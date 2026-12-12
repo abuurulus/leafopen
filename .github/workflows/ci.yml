@@ -50,11 +50,13 @@ jobs:
 
       - name: Start production preview
         run: |
-          npm run preview -- --port 4173 --strictPort &
+          nohup npm run preview -- --port 4173 --strictPort > preview.log 2>&1 &
           for i in $(seq 1 30); do
-            curl -fsS http://localhost:4173/ > /dev/null && break
+            curl -fsS http://localhost:4173/ > /dev/null && exit 0
             sleep 1
           done
+          cat preview.log
+          exit 1
 
       - name: Production regression (57 checks)
         env:
