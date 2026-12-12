@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# LeafOpen is a private, client-side field tool. There is no account area,
+# no user-generated public content and nothing to index beyond the landing app.

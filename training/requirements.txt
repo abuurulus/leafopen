@@ -1,0 +1,12 @@
+# Training / export dependencies.
+# Kaggle already ships torch, torchvision, numpy and sklearn; this file is for local runs.
+torch>=2.6
+torchvision>=0.21
+timm>=1.0.20
+numpy>=1.26
+Pillow>=10
+scikit-learn>=1.5
+onnx>=1.17
+onnxruntime>=1.20
+tqdm>=4.66
+requests>=2.32

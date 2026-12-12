@@ -1,0 +1,72 @@
+name: Web CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: web-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck and unit tests
+        run: |
+          npx tsc -b
+          npm test
+
+      - name: Build production bundle
+        run: npm run build
+
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Fetch external benchmark images
+        run: |
+          python -m pip install --quiet pillow requests
+          python training/download_benchmark.py --per-class 25
+
+      - name: Start production preview
+        run: |
+          npm run preview -- --port 4173 --strictPort &
+          for i in $(seq 1 30); do
+            curl -fsS http://localhost:4173/ > /dev/null && break
+            sleep 1
+          done
+
+      - name: Production regression (57 checks)
+        env:
+          BASE_URL: http://localhost:4173
+        run: npm run regression
+
+      - name: Upload regression evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: web-regression-evidence
+          path: |
+            artifacts/regression/
+            artifacts/downloads/
+          retention-days: 14

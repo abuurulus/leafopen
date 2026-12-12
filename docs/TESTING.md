@@ -1,0 +1,114 @@
+# Testing and proof
+
+LeafOpen is tested at four levels: unit logic, production end-to-end journeys, a real camera
+pipeline, and an external labelled benchmark. Commands below are run from the repository root.
+
+## 1. Unit tests — 52 passing
+
+```bash
+npm test
+```
+
+| File | Coverage |
+| --- | --- |
+| `src/lib/classifier.test.ts` | softmax, gating, confidence/margin, review routing |
+| `src/lib/duplicate.test.ts` | SHA-256 exact duplicates, pHash advisory, manual-exclusion semantics |
+| `src/lib/journal.test.ts` | QC flags, readiness, human review clearing model-review flags |
+| `src/lib/export.test.ts` | folder names, collisions, manifest/summary CSV, missing blobs |
+
+Vitest 5, Node environment, no network or model needed.
+
+## 2. Production regression — 57/57 checks
+
+```bash
+npm run build
+npm run preview -- --port 4173 --strictPort
+npm run regression
+```
+
+The suite runs against the production preview (service worker enabled) in Chromium, using four
+real rice photos from `benchmark/external-rice/` and downloads the actual ZIPs. Run
+`python training/download_benchmark.py` first to fetch those images.
+
+It asserts, with hard failures:
+
+- the app boots cross-origin isolated and loads the ONNX model,
+- Leaf Blast, Brown Spot and Healthy classify correctly; ambiguous Leaf Scald goes to review,
+- re-uploading the identical file keeps both copies, flags exactly one as an exact duplicate,
+  points it at the original, and never auto-skips it,
+- the library badge and counts reflect the duplicate,
+- default export includes both copies, excludes review, and writes
+  `manifest.csv`, `session_summary.csv`, `README.txt`, `MODEL_CARD.md`,
+- the manifest marks the review row `no` (not exported), records the duplicate hash/flag, and
+  the summary reports the true exported count (4),
+- manual exclusion persists after reload, keeps the file on disk, removes it from counts and
+  later ZIPs, and updates the summary (3),
+- manual relabelling replaces review status, records the reviewer note, clears the model-review
+  warning, and exports into `manual/Rice/Brown Spot/`,
+- the final export has all four folders/images and 100% journal readiness,
+- offline reload still loads the model from Cache Storage with no network,
+- six mobile routes have no horizontal overflow, no unnamed buttons, and a working bottom nav,
+- there are zero console errors or page errors.
+
+Saved outputs: `artifacts/downloads/journal-*.zip`,
+`artifacts/regression/*.png`, `artifacts/regression/m-*.png`.
+
+### What the checks look like
+
+| Check | Screenshot |
+| --- | --- |
+| Dashboard | `docs/screenshots/dashboard.jpg` |
+| Bulk upload finished | `docs/screenshots/bulk-upload.jpg` |
+| Duplicate badge | `docs/screenshots/duplicates.jpg` |
+| Human label | `docs/screenshots/manual-label.jpg` |
+| Offline reload | `docs/screenshots/offline.jpg` |
+| Field capture (fake camera) | `docs/screenshots/field-capture.jpg` |
+
+## 3. Camera pipeline
+
+The camera flow was exercised in Chromium with a synthetic 1280×720 Y4M clip:
+
+```bash
+chromium --use-fake-device-for-media-stream \
+  --use-fake-ui-for-media-stream \
+  --use-file-for-fake-video-capture=artifacts/fake-camera.y4m \
+  --autoplay-policy=no-user-gesture-required
+```
+
+Verified:
+
+- crop-lock modal scans a frame, locks **Rice**, and shows the lock in the camera corner,
+- shutter captures a frame, runs the model, and displays **Leaf Blast 93.1%**,
+- quality is **good**, one image is stored, live counts update to 1,
+- the crop/class/label controls remain usable at 412 px width.
+
+## 4. External benchmark — 98.0%
+
+| Metric | Result |
+| --- | --- |
+| Images | 150 (25 × 6 classes) |
+| Accuracy | 147/150 = **98.0%** |
+| Errors | 3, all adjacent classes |
+| Source | independent public rice dataset |
+
+Full method and limitations: [`BENCHMARK.md`](BENCHMARK.md). This is not field accuracy and not
+a substitute for the user's own held-out field photos.
+
+## 5. UI audit
+
+- Desktop 1440 px and mobile 412 px screenshots for Dashboard, Capture, Upload, Library,
+  Journal, Models and Settings.
+- No browser console errors, page errors, unnamed icon buttons, or horizontal overflow on the
+  six checked mobile routes.
+- Copy is explicit about model coverage: 1 of 37 crops live, 10 verified / 7 beta / 1
+  unsupported rice classes, and non-rice crops stored/manual until validated.
+
+## Known test limits
+
+- Android APK is built in GitHub Actions; the WebView camera cannot be exercised in CI without
+  a device/emulator. The browser camera path is tested with the fake device.
+- The user's three Google Drive folders are not in this repository. Once supplied, they are
+  scored against human labels and reported as the field benchmark; no accuracy claim is made
+  for them yet.
+- The regression suite needs the external benchmark images locally. Without them it fails
+  early with a clear missing-file error rather than pretending to pass.

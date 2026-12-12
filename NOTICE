@@ -1,0 +1,24 @@
+LeafOpen
+Copyright (c) 2026 LeafOpen contributors
+
+This product includes a rice leaf disease classifier derived from:
+
+  Huyt/rice-leaf-disease-efficientnet-b0
+  https://huggingface.co/Huyt/rice-leaf-disease-efficientnet-b0
+  Licence: Apache License 2.0
+
+The upstream model is an EfficientNet-B0 fine-tuned on a cleaned version of the public
+"Rice Leaf Disease Images" collection. LeafOpen exported the weights to ONNX (opset 17) with
+`training/export_rice_onnx.py`. The upstream model card documents the dataset cleaning,
+group-aware split and held-out metrics; see `docs/MODEL_CARD.md` for the full record.
+
+Apache License 2.0:
+  https://www.apache.org/licenses/LICENSE-2.0
+
+The LeafOpen application code (everything outside `public/models/` and the upstream-derived
+ONNX weights) is licensed under the MIT License; see `LICENSE`.
+
+ONNX Runtime Web is © Microsoft Corporation and licensed under the MIT License.
+Capacitor is © Ionic and licensed under the MIT License.
+React, Vite, client-zip, idb, fflate, exifr, lucide-react, Zustand and the bundled fonts
+retain their respective upstream licences.

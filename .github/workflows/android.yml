@@ -1,0 +1,90 @@
+name: Android APK
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'src/**'
+      - 'public/**'
+      - 'android/**'
+      - 'capacitor.config.ts'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'vite.config.ts'
+      - '.github/workflows/android.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build web app
+        run: npm run build
+
+      - name: Sync Capacitor
+        run: npx cap sync android
+
+      - name: Build debug APK
+        working-directory: android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon --stacktrace
+
+      - name: Collect APK
+        run: |
+          mkdir -p release
+          cp android/app/build/outputs/apk/debug/app-debug.apk release/leafopen-debug.apk
+          sha256sum release/leafopen-debug.apk > release/leafopen-debug.apk.sha256
+          ls -lh release
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: leafopen-debug-apk
+          path: release/
+          retention-days: 30
+
+      - name: Publish rolling APK release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: android-latest
+          name: LeafOpen Android — latest debug build
+          body: |
+            Debug-signed APK built from the latest `main` commit.
+
+            - Package: `app.leafopen`
+            - Install: allow "Install unknown apps" for your browser/file manager, then open the APK.
+            - This is a debug build for field testing, not a Play Store submission.
+            - Photos and predictions stay on the device.
+          files: |
+            release/leafopen-debug.apk
+            release/leafopen-debug.apk.sha256
+          prerelease: true
+          fail_on_unmatched_files: true

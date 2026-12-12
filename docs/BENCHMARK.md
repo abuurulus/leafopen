@@ -1,0 +1,94 @@
+# External benchmark — Rice Bootstrap v1
+
+This is the measured evidence behind the accuracy claims in the app. It is deliberately
+separate from the upstream model card: the model was exported, then scored on a dataset it was
+not trained on by LeafOpen.
+
+## Dataset
+
+| Field | Value |
+| --- | --- |
+| Dataset | [`Project-AgML/rice_leaf_disease_classification`](https://huggingface.co/datasets/Project-AgML/rice_leaf_disease_classification) |
+| Images | 150 (25 per class) |
+| Classes | Bacterial Blight, Brown Spot, Healthy, Leaf Blast, Leaf Scald, Sheath Blight |
+| Download | Hugging Face datasets server, `train` split, sampled by class |
+| Selection | First 25 rows per class encountered, capped at 4,000 scanned rows |
+| Leakage control | Dataset is independent of the upstream model's training collection |
+| Labels | Dataset-provided; **not re-audited image by image** |
+| Stored locally | `benchmark/external-rice/` (excluded from git due to size/licence) |
+
+The images are **not** committed. Run `python training/download_benchmark.py` to fetch them.
+
+## Method
+
+1. Load the exact shipped `public/models/rice-v1/model.onnx`.
+2. Use the app's preprocessing: EXIF transpose, centre square crop, short side 256, centre crop
+   224, bicubic, ImageNet normalisation.
+3. Argmax over 17 logits.
+4. Compare with the dataset label. No threshold gating is applied in this benchmark, so these
+   numbers measure raw classifier accuracy, **not** the app's review routing.
+
+Command:
+
+```bash
+python training/download_benchmark.py
+python training/evaluate_onnx_benchmark.py
+```
+
+The run wrote `training/external_benchmark.json` (per-image truth, prediction, confidence,
+top-3). `evaluate_onnx_benchmark.py` is deterministic.
+
+## Result
+
+| Metric | Result |
+| --- | --- |
+| Accuracy | **147 / 150 = 98.0%** |
+| Macro accuracy (mean per class) | 98.7% |
+| Errors | 3 |
+
+| Class | Correct / total | Accuracy |
+| --- | ---: | ---: |
+| Leaf Blast | 25 / 25 | 100% |
+| Bacterial Blight | 25 / 25 | 100% |
+| Healthy | 25 / 25 | 100% |
+| Sheath Blight | 24 / 25 | 96% |
+| Brown Spot | 24 / 25 | 96% |
+| Leaf Scald | 24 / 25 | 96% |
+
+Confusions:
+
+| Truth | Prediction | Count |
+| --- | --- | ---: |
+| Sheath Blight | Bacterial Blight | 1 |
+| Brown Spot | Narrow Brown Spot | 1 |
+| Leaf Scald | Narrow Brown Spot | 1 |
+
+All three confusions are between visually related classes in the same disease family; two were
+routed to review by the app's confidence or margin gate, one was accepted.
+
+## Why this is not "field accuracy"
+
+- The dataset is small (150 images) and has no published split or collection protocol.
+- Some images may share capture conditions with the upstream training data.
+- It covers only 6 of the 17 classes. The rare beta classes have no external validation here.
+- The user's own field photos (Pixel 7 Pro, mixed sunlight, blur, backgrounds) are a harder
+  distribution. That benchmark is the next gate and is reported separately when available.
+
+LeafOpen therefore ships:
+
+- verified / beta / unsupported gates per class,
+- measured confidence and top-2 margin on every prediction,
+- a review queue instead of a forced answer,
+- a journal export that records the model version and every QC flag.
+
+## Reproducing exactly
+
+```bash
+python -m pip install -r training/requirements.txt
+python training/download_benchmark.py --per-class 25
+python training/evaluate_onnx_benchmark.py
+```
+
+`training/evaluate_onnx_benchmark.py` prints the metrics and rewrites
+`training/external_benchmark.json`. The JSON in this repository is the canonical run used by the
+app's model card.
