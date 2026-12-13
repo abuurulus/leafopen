@@ -18,7 +18,7 @@ npm test
 
 Vitest 5, Node environment, no network or model needed.
 
-## 2. Production regression — 57/57 checks
+## 2. Production regression — 60/60 checks
 
 ```bash
 npm run build
@@ -36,6 +36,8 @@ It asserts, with hard failures:
 - Leaf Blast, Brown Spot and Healthy classify correctly; ambiguous Leaf Scald goes to review,
 - re-uploading the identical file keeps both copies, flags exactly one as an exact duplicate,
   points it at the original, and never auto-skips it,
+- **the same file twice in one batch** also produces two samples, exactly one duplicate flag,
+  and no console errors (verified with a fresh browser profile and IndexedDB inspection),
 - the library badge and counts reflect the duplicate,
 - default export includes both copies, excludes review, and writes
   `manifest.csv`, `session_summary.csv`, `README.txt`, `MODEL_CARD.md`,

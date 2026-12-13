@@ -106,7 +106,7 @@ Requirements: Node ≥ 24 (Capacitor CLI requirement), npm. The 16.6 MB model an
 ```bash
 npm test           # 52 unit tests
 npx tsc -b         # typecheck
-npm run regression # 57 production checks; needs benchmark images + preview running
+npm run regression # 60 production checks; needs benchmark images + preview running
 ```
 
 The regression suite drives real uploads, duplicates, manual exclusion, manual relabelling,

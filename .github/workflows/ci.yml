@@ -64,7 +64,7 @@ jobs:
           cat preview.log
           exit 1
 
-      - name: Production regression (57 checks)
+      - name: Production regression (60 checks)
         env:
           BASE_URL: http://localhost:4173
         run: npm run regression

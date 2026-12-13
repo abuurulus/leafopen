@@ -279,6 +279,37 @@ try {
 
   check('no browser console or page errors', errors.length === 0, errors.join(' | '));
 
+  // 11. Same-batch exact duplicates: a fresh profile uploads one file twice in
+  // a single picker selection. Both must be stored; exactly one is flagged.
+  const fresh = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+  const freshPage = await fresh.newPage();
+  const freshErrors = [];
+  freshPage.on('console', (msg) => {
+    if (msg.type() === 'error') freshErrors.push(msg.text());
+  });
+  freshPage.on('pageerror', (error) => freshErrors.push(error.message));
+  await freshPage.goto(`${BASE}/upload`, { waitUntil: 'networkidle' });
+  await freshPage.locator('input[type=file]').first().setInputFiles([files.blast, files.blast]);
+  await freshPage.getByText('2 images queued.').waitFor();
+  await freshPage.getByRole('button', { name: /Process queue/ }).click();
+  const sameBatch = await (async () => {
+    const started = Date.now();
+    while (Date.now() - started < 120_000) {
+      const all = await readSamples(freshPage);
+      if (all.length === 2) return all;
+      await freshPage.waitForTimeout(500);
+    }
+    throw new Error('Timed out waiting for the same-batch duplicate pair');
+  })();
+  check('same-batch duplicate stores both copies', sameBatch.length === 2);
+  check(
+    'same-batch duplicate flags exactly one copy',
+    sameBatch.filter((sample) => sample.exactDuplicate).length === 1,
+    sameBatch.map((sample) => sample.exactDuplicate).join(','),
+  );
+  check('same-batch duplicate has no console errors', freshErrors.length === 0, freshErrors.join(' | '));
+  await fresh.close();
+
   console.log(
     JSON.stringify(
       {

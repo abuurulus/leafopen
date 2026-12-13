@@ -39,6 +39,9 @@ jobs:
           distribution: temurin
           java-version: 21
 
+      - name: Set up Gradle cache
+        uses: gradle/actions/setup-gradle@v4
+
       - name: Set up Android SDK
         run: |
           SDKMANAGER="${ANDROID_HOME}/cmdline-tools/latest/bin/sdkmanager"
@@ -58,7 +61,22 @@ jobs:
         working-directory: android
         run: |
           chmod +x gradlew
-          ./gradlew assembleDebug --no-daemon --stacktrace
+          # Maven Central rate-limits shared GitHub runner IPs (HTTP 429).
+          # Gradle caches each successful artifact, so a short retry loop
+          # makes the build resilient without hiding real compile errors.
+          for attempt in 1 2 3 4; do
+            echo "Gradle attempt ${attempt}/4"
+            if ./gradlew assembleDebug --no-daemon --stacktrace \
+              -Dorg.gradle.internal.http.connectionTimeout=60000 \
+              -Dorg.gradle.internal.http.socketTimeout=60000; then
+              exit 0
+            fi
+            if [ "${attempt}" -lt 4 ]; then
+              echo "Gradle failed; retrying in $((attempt * 20))s"
+              sleep $((attempt * 20))
+            fi
+          done
+          exit 1
 
       - name: Collect APK
         run: |
