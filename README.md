@@ -69,6 +69,10 @@ second counted image with a non-blocking **Duplicate** badge; the user decides w
 exclude it. Photos of the same leaf at a different angle, lighting or resolution are different
 files and are not treated as duplicates.
 
+<p align="center">
+  <img src="docs/screenshots/journal.jpg" alt="Journal export readiness, issue breakdown and manifest contents" width="760">
+</p>
+
 | Bulk upload | Duplicate transparency |
 | --- | --- |
 | ![Bulk upload](docs/screenshots/bulk-upload.jpg) | ![Duplicate badge](docs/screenshots/duplicates.jpg) |
