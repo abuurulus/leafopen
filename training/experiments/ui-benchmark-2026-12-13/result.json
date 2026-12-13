@@ -1,0 +1,1561 @@
+{
+  "total": 150,
+  "requested": 150,
+  "elapsedMs": 29301,
+  "msPerImage": 195,
+  "accuracy": 0.9933,
+  "classified": 150,
+  "verified": 145,
+  "verifiedCorrect": 144,
+  "verifiedPrecision": 0.9931,
+  "review": 5,
+  "unusable": 0,
+  "quality": {
+    "warn": 121,
+    "good": 29
+  },
+  "perClass": {
+    "Healthy": {
+      "n": 25,
+      "correct": 25,
+      "review": 0,
+      "unusable": 0
+    },
+    "Brown_Spot": {
+      "n": 25,
+      "correct": 25,
+      "review": 1,
+      "unusable": 0
+    },
+    "Leaf_Scald": {
+      "n": 25,
+      "correct": 25,
+      "review": 2,
+      "unusable": 0
+    },
+    "Leaf_Blast": {
+      "n": 25,
+      "correct": 25,
+      "review": 0,
+      "unusable": 0
+    },
+    "Sheath_Blight": {
+      "n": 25,
+      "correct": 24,
+      "review": 1,
+      "unusable": 0
+    },
+    "Bacterial_Blight": {
+      "n": 25,
+      "correct": 25,
+      "review": 1,
+      "unusable": 0
+    }
+  },
+  "confusions": {
+    "Sheath_Blight -> Bacterial_Blight": 1
+  },
+  "errors": [],
+  "rows": [
+    {
+      "file": "02552.jpg",
+      "expected": "Healthy",
+      "predicted": "Healthy",
+      "label": "Healthy",
+      "confidence": 0.8791004372333303,
+      "margin": 0.8660736141884262,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01912.jpg",
+      "expected": "Brown_Spot",
+      "predicted": "Brown_Spot",
+      "label": "Brown Spot",
+      "confidence": 0.9337603937556843,
+      "margin": 0.9223725582938476,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "03211.jpg",
+      "expected": "Leaf_Scald",
+      "predicted": "Leaf_Scald",
+      "label": "Leaf Scald",
+      "confidence": 0.9348824670202152,
+      "margin": 0.9143281444153667,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00022.jpg",
+      "expected": "Leaf_Blast",
+      "predicted": "Leaf_Blast",
+      "label": "Leaf Blast",
+      "confidence": 0.9473803105608475,
+      "margin": 0.9407605656686846,
+      "status": "verified",
+      "quality": "good"
+    },
+    {
+      "file": "00643.jpg",
+      "expected": "Sheath_Blight",
+      "predicted": "Sheath_Blight",
+      "label": "Sheath Blight",
+      "confidence": 0.7100156237463047,
+      "margin": 0.6642695089309962,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00003.jpg",
+      "expected": "Leaf_Blast",
+      "predicted": "Leaf_Blast",
+      "label": "Leaf Blast",
+      "confidence": 0.933841326407039,
+      "margin": 0.9158700269870066,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "02554.jpg",
+      "expected": "Healthy",
+      "predicted": "Healthy",
+      "label": "Healthy",
+      "confidence": 0.9442629303368599,
+      "margin": 0.9228355456254855,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00018.jpg",
+      "expected": "Leaf_Blast",
+      "predicted": "Leaf_Blast",
+      "label": "Leaf Blast",
+      "confidence": 0.7511382021334648,
+      "margin": 0.6458420973803306,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00010.jpg",
+      "expected": "Leaf_Blast",
+      "predicted": "Leaf_Blast",
+      "label": "Leaf Blast",
+      "confidence": 0.9310121255422129,
+      "margin": 0.9224274768690911,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00005.jpg",
+      "expected": "Leaf_Blast",
+      "predicted": "Leaf_Blast",
+      "label": "Leaf Blast",
+      "confidence": 0.8952052134234634,
+      "margin": 0.8765272870999472,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01905.jpg",
+      "expected": "Brown_Spot",
+      "predicted": "Brown_Spot",
+      "label": "Brown Spot",
+      "confidence": 0.8918752393082839,
+      "margin": 0.8740561354070391,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01925.jpg",
+      "expected": "Brown_Spot",
+      "predicted": "Brown_Spot",
+      "label": "Brown Spot",
+      "confidence": 0.965885846384605,
+      "margin": 0.9595192363052851,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "03220.jpg",
+      "expected": "Leaf_Scald",
+      "predicted": "Leaf_Scald",
+      "label": "Leaf Scald",
+      "confidence": 0.3610002674220354,
+      "margin": 0.25032806427166043,
+      "status": "review",
+      "quality": "warn"
+    },
+    {
+      "file": "01910.jpg",
+      "expected": "Brown_Spot",
+      "predicted": "Brown_Spot",
+      "label": "Brown Spot",
+      "confidence": 0.9291604834832119,
+      "margin": 0.9139217981179936,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01903.jpg",
+      "expected": "Brown_Spot",
+      "predicted": "Brown_Spot",
+      "label": "Brown Spot",
+      "confidence": 0.9198698214911084,
+      "margin": 0.9016186954219488,
+      "status": "verified",
+      "quality": "good"
+    },
+    {
+      "file": "00646.jpg",
+      "expected": "Sheath_Blight",
+      "predicted": "Sheath_Blight",
+      "label": "Sheath Blight",
+      "confidence": 0.8592002922422876,
+      "margin": 0.8335383986310507,
+      "status": "verified",
+      "quality": "good"
+    },
+    {
+      "file": "00000.jpg",
+      "expected": "Leaf_Blast",
+      "predicted": "Leaf_Blast",
+      "label": "Leaf Blast",
+      "confidence": 0.961509960730143,
+      "margin": 0.9573837982159766,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00642.jpg",
+      "expected": "Sheath_Blight",
+      "predicted": "Sheath_Blight",
+      "label": "Sheath Blight",
+      "confidence": 0.8494144838047629,
+      "margin": 0.8319003585562456,
+      "status": "verified",
+      "quality": "good"
+    },
+    {
+      "file": "00008.jpg",
+      "expected": "Leaf_Blast",
+      "predicted": "Leaf_Blast",
+      "label": "Leaf Blast",
+      "confidence": 0.8934675941301357,
+      "margin": 0.8811171553283426,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00638.jpg",
+      "expected": "Sheath_Blight",
+      "predicted": "Sheath_Blight",
+      "label": "Sheath Blight",
+      "confidence": 0.8930904144812497,
+      "margin": 0.8600781921914858,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01917.jpg",
+      "expected": "Brown_Spot",
+      "predicted": "Brown_Spot",
+      "label": "Brown Spot",
+      "confidence": 0.9871667312858043,
+      "margin": 0.985581719211737,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "02561.jpg",
+      "expected": "Healthy",
+      "predicted": "Healthy",
+      "label": "Healthy",
+      "confidence": 0.9480193503396285,
+      "margin": 0.9398677104138434,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01904.jpg",
+      "expected": "Brown_Spot",
+      "predicted": "Brown_Spot",
+      "label": "Brown Spot",
+      "confidence": 0.8968240211591193,
+      "margin": 0.8830785505362192,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01274.jpg",
+      "expected": "Bacterial_Blight",
+      "predicted": "Bacterial_Blight",
+      "label": "Bacterial Leaf Blight",
+      "confidence": 0.7991759053629808,
+      "margin": 0.7660968518089876,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01290.jpg",
+      "expected": "Bacterial_Blight",
+      "predicted": "Bacterial_Blight",
+      "label": "Bacterial Leaf Blight",
+      "confidence": 0.9588120744645625,
+      "margin": 0.9509352078240692,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00650.jpg",
+      "expected": "Sheath_Blight",
+      "predicted": "Sheath_Blight",
+      "label": "Sheath Blight",
+      "confidence": 0.7544841470646053,
+      "margin": 0.6440190329516734,
+      "status": "verified",
+      "quality": "good"
+    },
+    {
+      "file": "01911.jpg",
+      "expected": "Brown_Spot",
+      "predicted": "Brown_Spot",
+      "label": "Brown Spot",
+      "confidence": 0.9163989659700448,
+      "margin": 0.9034575925576859,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "03219.jpg",
+      "expected": "Leaf_Scald",
+      "predicted": "Leaf_Scald",
+      "label": "Leaf Scald",
+      "confidence": 0.9428533248767486,
+      "margin": 0.930193537625451,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00644.jpg",
+      "expected": "Sheath_Blight",
+      "predicted": "Sheath_Blight",
+      "label": "Sheath Blight",
+      "confidence": 0.9325264504363326,
+      "margin": 0.9143435965595763,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "02559.jpg",
+      "expected": "Healthy",
+      "predicted": "Healthy",
+      "label": "Healthy",
+      "confidence": 0.9702744604536621,
+      "margin": 0.9658324555414168,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "02557.jpg",
+      "expected": "Healthy",
+      "predicted": "Healthy",
+      "label": "Healthy",
+      "confidence": 0.9292035860818785,
+      "margin": 0.9173387872699471,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00017.jpg",
+      "expected": "Leaf_Blast",
+      "predicted": "Leaf_Blast",
+      "label": "Leaf Blast",
+      "confidence": 0.9409054423203104,
+      "margin": 0.9317331034852014,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00655.jpg",
+      "expected": "Sheath_Blight",
+      "predicted": "Bacterial_Blight",
+      "label": "Bacterial Leaf Blight",
+      "confidence": 0.7385776622670405,
+      "margin": 0.6780217957637212,
+      "status": "verified",
+      "quality": "good"
+    },
+    {
+      "file": "01924.jpg",
+      "expected": "Brown_Spot",
+      "predicted": "Brown_Spot",
+      "label": "Brown Spot",
+      "confidence": 0.966722527735493,
+      "margin": 0.9595560408641168,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00637.jpg",
+      "expected": "Sheath_Blight",
+      "predicted": "Sheath_Blight",
+      "label": "Sheath Blight",
+      "confidence": 0.9305251023849802,
+      "margin": 0.9203561331849538,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00652.jpg",
+      "expected": "Sheath_Blight",
+      "predicted": "Sheath_Blight",
+      "label": "Sheath Blight",
+      "confidence": 0.9702260191713787,
+      "margin": 0.9640679451330667,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00002.jpg",
+      "expected": "Leaf_Blast",
+      "predicted": "Leaf_Blast",
+      "label": "Leaf Blast",
+      "confidence": 0.9732919545506922,
+      "margin": 0.9699359788977001,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00001.jpg",
+      "expected": "Leaf_Blast",
+      "predicted": "Leaf_Blast",
+      "label": "Leaf Blast",
+      "confidence": 0.9110971133279101,
+      "margin": 0.8968330268391665,
+      "status": "verified",
+      "quality": "good"
+    },
+    {
+      "file": "00011.jpg",
+      "expected": "Leaf_Blast",
+      "predicted": "Leaf_Blast",
+      "label": "Leaf Blast",
+      "confidence": 0.9693189120263772,
+      "margin": 0.9641682662936181,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "03204.jpg",
+      "expected": "Leaf_Scald",
+      "predicted": "Leaf_Scald",
+      "label": "Leaf Scald",
+      "confidence": 0.9302761816279543,
+      "margin": 0.9205325990475635,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "03203.jpg",
+      "expected": "Leaf_Scald",
+      "predicted": "Leaf_Scald",
+      "label": "Leaf Scald",
+      "confidence": 0.961242835134834,
+      "margin": 0.9519082723390466,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "03218.jpg",
+      "expected": "Leaf_Scald",
+      "predicted": "Leaf_Scald",
+      "label": "Leaf Scald",
+      "confidence": 0.9258666179827926,
+      "margin": 0.9148573416693982,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01288.jpg",
+      "expected": "Bacterial_Blight",
+      "predicted": "Bacterial_Blight",
+      "label": "Bacterial Leaf Blight",
+      "confidence": 0.9614551519384941,
+      "margin": 0.9492585189797431,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "03210.jpg",
+      "expected": "Leaf_Scald",
+      "predicted": "Leaf_Scald",
+      "label": "Leaf Scald",
+      "confidence": 0.8037182294885565,
+      "margin": 0.7181054936712532,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01266.jpg",
+      "expected": "Bacterial_Blight",
+      "predicted": "Bacterial_Blight",
+      "label": "Bacterial Leaf Blight",
+      "confidence": 0.95267401028282,
+      "margin": 0.9305959939117489,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01915.jpg",
+      "expected": "Brown_Spot",
+      "predicted": "Brown_Spot",
+      "label": "Brown Spot",
+      "confidence": 0.9816405386407917,
+      "margin": 0.9774170602475374,
+      "status": "verified",
+      "quality": "good"
+    },
+    {
+      "file": "03202.jpg",
+      "expected": "Leaf_Scald",
+      "predicted": "Leaf_Scald",
+      "label": "Leaf Scald",
+      "confidence": 0.9084632288557751,
+      "margin": 0.8911685051293157,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01902.jpg",
+      "expected": "Brown_Spot",
+      "predicted": "Brown_Spot",
+      "label": "Brown Spot",
+      "confidence": 0.8785035592055487,
+      "margin": 0.8622722028880045,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "02556.jpg",
+      "expected": "Healthy",
+      "predicted": "Healthy",
+      "label": "Healthy",
+      "confidence": 0.9152804924916564,
+      "margin": 0.9029097862324679,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "02567.jpg",
+      "expected": "Healthy",
+      "predicted": "Healthy",
+      "label": "Healthy",
+      "confidence": 0.9533983963856363,
+      "margin": 0.9469229775090323,
+      "status": "verified",
+      "quality": "good"
+    },
+    {
+      "file": "03214.jpg",
+      "expected": "Leaf_Scald",
+      "predicted": "Leaf_Scald",
+      "label": "Leaf Scald",
+      "confidence": 0.8877939079076866,
+      "margin": 0.8743673932670599,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00013.jpg",
+      "expected": "Leaf_Blast",
+      "predicted": "Leaf_Blast",
+      "label": "Leaf Blast",
+      "confidence": 0.9533527268945206,
+      "margin": 0.9472304782290136,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00636.jpg",
+      "expected": "Sheath_Blight",
+      "predicted": "Sheath_Blight",
+      "label": "Sheath Blight",
+      "confidence": 0.8787432772153411,
+      "margin": 0.8560443258282748,
+      "status": "verified",
+      "quality": "good"
+    },
+    {
+      "file": "00640.jpg",
+      "expected": "Sheath_Blight",
+      "predicted": "Sheath_Blight",
+      "label": "Sheath Blight",
+      "confidence": 0.9508334785518268,
+      "margin": 0.9359347253027517,
+      "status": "verified",
+      "quality": "good"
+    },
+    {
+      "file": "02568.jpg",
+      "expected": "Healthy",
+      "predicted": "Healthy",
+      "label": "Healthy",
+      "confidence": 0.821460625552379,
+      "margin": 0.7981371663208605,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "03205.jpg",
+      "expected": "Leaf_Scald",
+      "predicted": "Leaf_Scald",
+      "label": "Leaf Scald",
+      "confidence": 0.9625294083679199,
+      "margin": 0.9568826123508591,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00657.jpg",
+      "expected": "Sheath_Blight",
+      "predicted": "Sheath_Blight",
+      "label": "Sheath Blight",
+      "confidence": 0.9810235398685208,
+      "margin": 0.9775656200357511,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00656.jpg",
+      "expected": "Sheath_Blight",
+      "predicted": "Sheath_Blight",
+      "label": "Sheath Blight",
+      "confidence": 0.8611436574924373,
+      "margin": 0.8408152941841052,
+      "status": "verified",
+      "quality": "good"
+    },
+    {
+      "file": "01278.jpg",
+      "expected": "Bacterial_Blight",
+      "predicted": "Bacterial_Blight",
+      "label": "Bacterial Leaf Blight",
+      "confidence": 0.9136956194800258,
+      "margin": 0.9019466163535302,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00012.jpg",
+      "expected": "Leaf_Blast",
+      "predicted": "Leaf_Blast",
+      "label": "Leaf Blast",
+      "confidence": 0.9694753480541243,
+      "margin": 0.9640736456685608,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01922.jpg",
+      "expected": "Brown_Spot",
+      "predicted": "Brown_Spot",
+      "label": "Brown Spot",
+      "confidence": 0.9420504297372929,
+      "margin": 0.9236755805910059,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01283.jpg",
+      "expected": "Bacterial_Blight",
+      "predicted": "Bacterial_Blight",
+      "label": "Bacterial Leaf Blight",
+      "confidence": 0.9830946448460329,
+      "margin": 0.9802361576227104,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01273.jpg",
+      "expected": "Bacterial_Blight",
+      "predicted": "Bacterial_Blight",
+      "label": "Bacterial Leaf Blight",
+      "confidence": 0.8913741293706702,
+      "margin": 0.8749177701617241,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00648.jpg",
+      "expected": "Sheath_Blight",
+      "predicted": "Sheath_Blight",
+      "label": "Sheath Blight",
+      "confidence": 0.9671055636547216,
+      "margin": 0.9621965967041541,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00009.jpg",
+      "expected": "Leaf_Blast",
+      "predicted": "Leaf_Blast",
+      "label": "Leaf Blast",
+      "confidence": 0.9530641872700598,
+      "margin": 0.9458337682701012,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "02566.jpg",
+      "expected": "Healthy",
+      "predicted": "Healthy",
+      "label": "Healthy",
+      "confidence": 0.8749840064744066,
+      "margin": 0.8511438704307605,
+      "status": "verified",
+      "quality": "good"
+    },
+    {
+      "file": "01271.jpg",
+      "expected": "Bacterial_Blight",
+      "predicted": "Bacterial_Blight",
+      "label": "Bacterial Leaf Blight",
+      "confidence": 0.8820327696137021,
+      "margin": 0.8656621984431648,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01909.jpg",
+      "expected": "Brown_Spot",
+      "predicted": "Brown_Spot",
+      "label": "Brown Spot",
+      "confidence": 0.8561157254850498,
+      "margin": 0.8389749425343187,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00635.jpg",
+      "expected": "Sheath_Blight",
+      "predicted": "Sheath_Blight",
+      "label": "Sheath Blight",
+      "confidence": 0.9147381784754622,
+      "margin": 0.903680647534671,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "02569.jpg",
+      "expected": "Healthy",
+      "predicted": "Healthy",
+      "label": "Healthy",
+      "confidence": 0.8832245721702878,
+      "margin": 0.8648756695784101,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "02565.jpg",
+      "expected": "Healthy",
+      "predicted": "Healthy",
+      "label": "Healthy",
+      "confidence": 0.8838681014313305,
+      "margin": 0.867499457791075,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "02553.jpg",
+      "expected": "Healthy",
+      "predicted": "Healthy",
+      "label": "Healthy",
+      "confidence": 0.908697278869751,
+      "margin": 0.8958144408549271,
+      "status": "verified",
+      "quality": "good"
+    },
+    {
+      "file": "01280.jpg",
+      "expected": "Bacterial_Blight",
+      "predicted": "Bacterial_Blight",
+      "label": "Bacterial Leaf Blight",
+      "confidence": 0.798884962947727,
+      "margin": 0.7481593559998834,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "03221.jpg",
+      "expected": "Leaf_Scald",
+      "predicted": "Leaf_Scald",
+      "label": "Leaf Scald",
+      "confidence": 0.9358161877853924,
+      "margin": 0.9269241318360536,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "03217.jpg",
+      "expected": "Leaf_Scald",
+      "predicted": "Leaf_Scald",
+      "label": "Leaf Scald",
+      "confidence": 0.9275823583750874,
+      "margin": 0.9125238601061525,
+      "status": "verified",
+      "quality": "good"
+    },
+    {
+      "file": "00649.jpg",
+      "expected": "Sheath_Blight",
+      "predicted": "Sheath_Blight",
+      "label": "Sheath Blight",
+      "confidence": 0.9328131313051722,
+      "margin": 0.925143510689096,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "02572.jpg",
+      "expected": "Healthy",
+      "predicted": "Healthy",
+      "label": "Healthy",
+      "confidence": 0.9087898858816755,
+      "margin": 0.8913560023621875,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01916.jpg",
+      "expected": "Brown_Spot",
+      "predicted": "Brown_Spot",
+      "label": "Brown Spot",
+      "confidence": 0.9284449486980815,
+      "margin": 0.9189896406356429,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "02562.jpg",
+      "expected": "Healthy",
+      "predicted": "Healthy",
+      "label": "Healthy",
+      "confidence": 0.9505057102125761,
+      "margin": 0.9443871439229228,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01279.jpg",
+      "expected": "Bacterial_Blight",
+      "predicted": "Bacterial_Blight",
+      "label": "Bacterial Leaf Blight",
+      "confidence": 0.302822008892779,
+      "margin": 0.13943389927665156,
+      "status": "review",
+      "quality": "warn"
+    },
+    {
+      "file": "00019.jpg",
+      "expected": "Leaf_Blast",
+      "predicted": "Leaf_Blast",
+      "label": "Leaf Blast",
+      "confidence": 0.9061240251943606,
+      "margin": 0.8837438787216388,
+      "status": "verified",
+      "quality": "good"
+    },
+    {
+      "file": "00651.jpg",
+      "expected": "Sheath_Blight",
+      "predicted": "Sheath_Blight",
+      "label": "Sheath Blight",
+      "confidence": 0.7606455128006345,
+      "margin": 0.6330029518991334,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00021.jpg",
+      "expected": "Leaf_Blast",
+      "predicted": "Leaf_Blast",
+      "label": "Leaf Blast",
+      "confidence": 0.9459412208432129,
+      "margin": 0.9402178711317145,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01269.jpg",
+      "expected": "Bacterial_Blight",
+      "predicted": "Bacterial_Blight",
+      "label": "Bacterial Leaf Blight",
+      "confidence": 0.8109924807743054,
+      "margin": 0.7898194369116995,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01919.jpg",
+      "expected": "Brown_Spot",
+      "predicted": "Brown_Spot",
+      "label": "Brown Spot",
+      "confidence": 0.9569862808313396,
+      "margin": 0.9472669793825926,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "02563.jpg",
+      "expected": "Healthy",
+      "predicted": "Healthy",
+      "label": "Healthy",
+      "confidence": 0.8995187175448451,
+      "margin": 0.8881818986320027,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "02571.jpg",
+      "expected": "Healthy",
+      "predicted": "Healthy",
+      "label": "Healthy",
+      "confidence": 0.9795388610513771,
+      "margin": 0.9738382135005879,
+      "status": "verified",
+      "quality": "good"
+    },
+    {
+      "file": "00654.jpg",
+      "expected": "Sheath_Blight",
+      "predicted": "Sheath_Blight",
+      "label": "Sheath Blight",
+      "confidence": 0.3123898077700544,
+      "margin": 0.12309468437037602,
+      "status": "review",
+      "quality": "warn"
+    },
+    {
+      "file": "01906.jpg",
+      "expected": "Brown_Spot",
+      "predicted": "Brown_Spot",
+      "label": "Brown Spot",
+      "confidence": 0.8999592721102725,
+      "margin": 0.8863812612472318,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "02548.jpg",
+      "expected": "Healthy",
+      "predicted": "Healthy",
+      "label": "Healthy",
+      "confidence": 0.9328262656119755,
+      "margin": 0.9206202922167354,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "03209.jpg",
+      "expected": "Leaf_Scald",
+      "predicted": "Leaf_Scald",
+      "label": "Leaf Scald",
+      "confidence": 0.945238766063365,
+      "margin": 0.9365966276322606,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "02550.jpg",
+      "expected": "Healthy",
+      "predicted": "Healthy",
+      "label": "Healthy",
+      "confidence": 0.9184546967864639,
+      "margin": 0.9044712125590845,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00007.jpg",
+      "expected": "Leaf_Blast",
+      "predicted": "Leaf_Blast",
+      "label": "Leaf Blast",
+      "confidence": 0.9326683047732823,
+      "margin": 0.9194995843305832,
+      "status": "verified",
+      "quality": "good"
+    },
+    {
+      "file": "01284.jpg",
+      "expected": "Bacterial_Blight",
+      "predicted": "Bacterial_Blight",
+      "label": "Bacterial Leaf Blight",
+      "confidence": 0.9624141538048921,
+      "margin": 0.953837238388776,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00020.jpg",
+      "expected": "Leaf_Blast",
+      "predicted": "Leaf_Blast",
+      "label": "Leaf Blast",
+      "confidence": 0.8790541855541494,
+      "margin": 0.866379727551461,
+      "status": "verified",
+      "quality": "good"
+    },
+    {
+      "file": "01926.jpg",
+      "expected": "Brown_Spot",
+      "predicted": "Brown_Spot",
+      "label": "Brown Spot",
+      "confidence": 0.6768502305218156,
+      "margin": 0.519569777884049,
+      "status": "verified",
+      "quality": "good"
+    },
+    {
+      "file": "01908.jpg",
+      "expected": "Brown_Spot",
+      "predicted": "Brown_Spot",
+      "label": "Brown Spot",
+      "confidence": 0.9616782781474408,
+      "margin": 0.9550588111608794,
+      "status": "verified",
+      "quality": "good"
+    },
+    {
+      "file": "00004.jpg",
+      "expected": "Leaf_Blast",
+      "predicted": "Leaf_Blast",
+      "label": "Leaf Blast",
+      "confidence": 0.9575815745647148,
+      "margin": 0.9510833670865754,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01272.jpg",
+      "expected": "Bacterial_Blight",
+      "predicted": "Bacterial_Blight",
+      "label": "Bacterial Leaf Blight",
+      "confidence": 0.9277211667476178,
+      "margin": 0.9147510866912355,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00641.jpg",
+      "expected": "Sheath_Blight",
+      "predicted": "Sheath_Blight",
+      "label": "Sheath Blight",
+      "confidence": 0.8595462063952728,
+      "margin": 0.8342616196588122,
+      "status": "verified",
+      "quality": "good"
+    },
+    {
+      "file": "02564.jpg",
+      "expected": "Healthy",
+      "predicted": "Healthy",
+      "label": "Healthy",
+      "confidence": 0.9268878873730418,
+      "margin": 0.9184057857010443,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "03208.jpg",
+      "expected": "Leaf_Scald",
+      "predicted": "Leaf_Scald",
+      "label": "Leaf Scald",
+      "confidence": 0.50410641712645,
+      "margin": 0.11088152377405353,
+      "status": "review",
+      "quality": "good"
+    },
+    {
+      "file": "03216.jpg",
+      "expected": "Leaf_Scald",
+      "predicted": "Leaf_Scald",
+      "label": "Leaf Scald",
+      "confidence": 0.730912903901601,
+      "margin": 0.6366916230014034,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00658.jpg",
+      "expected": "Sheath_Blight",
+      "predicted": "Sheath_Blight",
+      "label": "Sheath Blight",
+      "confidence": 0.7818402749517124,
+      "margin": 0.735526422684532,
+      "status": "verified",
+      "quality": "good"
+    },
+    {
+      "file": "00647.jpg",
+      "expected": "Sheath_Blight",
+      "predicted": "Sheath_Blight",
+      "label": "Sheath Blight",
+      "confidence": 0.8852310213503444,
+      "margin": 0.865230248684459,
+      "status": "verified",
+      "quality": "good"
+    },
+    {
+      "file": "01281.jpg",
+      "expected": "Bacterial_Blight",
+      "predicted": "Bacterial_Blight",
+      "label": "Bacterial Leaf Blight",
+      "confidence": 0.8815994986058827,
+      "margin": 0.8603591487978672,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "03223.jpg",
+      "expected": "Leaf_Scald",
+      "predicted": "Leaf_Scald",
+      "label": "Leaf Scald",
+      "confidence": 0.9619347049331218,
+      "margin": 0.9561638408434204,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01286.jpg",
+      "expected": "Bacterial_Blight",
+      "predicted": "Bacterial_Blight",
+      "label": "Bacterial Leaf Blight",
+      "confidence": 0.9739452482826023,
+      "margin": 0.9689690741105127,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00014.jpg",
+      "expected": "Leaf_Blast",
+      "predicted": "Leaf_Blast",
+      "label": "Leaf Blast",
+      "confidence": 0.7297183143815763,
+      "margin": 0.5311843595288507,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01289.jpg",
+      "expected": "Bacterial_Blight",
+      "predicted": "Bacterial_Blight",
+      "label": "Bacterial Leaf Blight",
+      "confidence": 0.8504835014524278,
+      "margin": 0.8094727691140375,
+      "status": "verified",
+      "quality": "good"
+    },
+    {
+      "file": "00653.jpg",
+      "expected": "Sheath_Blight",
+      "predicted": "Sheath_Blight",
+      "label": "Sheath Blight",
+      "confidence": 0.9427922837351111,
+      "margin": 0.9338925985642413,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00639.jpg",
+      "expected": "Sheath_Blight",
+      "predicted": "Sheath_Blight",
+      "label": "Sheath Blight",
+      "confidence": 0.9906835077776401,
+      "margin": 0.9895167635256839,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01914.jpg",
+      "expected": "Brown_Spot",
+      "predicted": "Brown_Spot",
+      "label": "Brown Spot",
+      "confidence": 0.9739627909156844,
+      "margin": 0.9688703907875132,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "02558.jpg",
+      "expected": "Healthy",
+      "predicted": "Healthy",
+      "label": "Healthy",
+      "confidence": 0.8843692066781101,
+      "margin": 0.8701176295573945,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "02549.jpg",
+      "expected": "Healthy",
+      "predicted": "Healthy",
+      "label": "Healthy",
+      "confidence": 0.9130917002972426,
+      "margin": 0.9023248531979968,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01923.jpg",
+      "expected": "Brown_Spot",
+      "predicted": "Brown_Spot",
+      "label": "Brown Spot",
+      "confidence": 0.9537491894716689,
+      "margin": 0.9447494900855868,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01267.jpg",
+      "expected": "Bacterial_Blight",
+      "predicted": "Bacterial_Blight",
+      "label": "Bacterial Leaf Blight",
+      "confidence": 0.7782481479692885,
+      "margin": 0.6667727331405567,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01918.jpg",
+      "expected": "Brown_Spot",
+      "predicted": "Brown_Spot",
+      "label": "Brown Spot",
+      "confidence": 0.8180838814098601,
+      "margin": 0.7713558140160419,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01287.jpg",
+      "expected": "Bacterial_Blight",
+      "predicted": "Bacterial_Blight",
+      "label": "Bacterial Leaf Blight",
+      "confidence": 0.9278077448131987,
+      "margin": 0.9172018081421007,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00024.jpg",
+      "expected": "Leaf_Blast",
+      "predicted": "Leaf_Blast",
+      "label": "Leaf Blast",
+      "confidence": 0.9769252581502028,
+      "margin": 0.9720798361283082,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "02555.jpg",
+      "expected": "Healthy",
+      "predicted": "Healthy",
+      "label": "Healthy",
+      "confidence": 0.9384098318084216,
+      "margin": 0.9248711423436821,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01268.jpg",
+      "expected": "Bacterial_Blight",
+      "predicted": "Bacterial_Blight",
+      "label": "Bacterial Leaf Blight",
+      "confidence": 0.961624878097631,
+      "margin": 0.9543707560003029,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01907.jpg",
+      "expected": "Brown_Spot",
+      "predicted": "Brown_Spot",
+      "label": "Brown Spot",
+      "confidence": 0.956701088014725,
+      "margin": 0.9487703715264713,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00645.jpg",
+      "expected": "Sheath_Blight",
+      "predicted": "Sheath_Blight",
+      "label": "Sheath Blight",
+      "confidence": 0.9312604755659231,
+      "margin": 0.919345781155261,
+      "status": "verified",
+      "quality": "good"
+    },
+    {
+      "file": "03215.jpg",
+      "expected": "Leaf_Scald",
+      "predicted": "Leaf_Scald",
+      "label": "Leaf Scald",
+      "confidence": 0.907358702421993,
+      "margin": 0.89505355930073,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01913.jpg",
+      "expected": "Brown_Spot",
+      "predicted": "Brown_Spot",
+      "label": "Brown Spot",
+      "confidence": 0.42900003645502316,
+      "margin": 0.005556761898688312,
+      "status": "review",
+      "quality": "good"
+    },
+    {
+      "file": "01921.jpg",
+      "expected": "Brown_Spot",
+      "predicted": "Brown_Spot",
+      "label": "Brown Spot",
+      "confidence": 0.9488265136194277,
+      "margin": 0.9430454609603676,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00023.jpg",
+      "expected": "Leaf_Blast",
+      "predicted": "Leaf_Blast",
+      "label": "Leaf Blast",
+      "confidence": 0.903371313712471,
+      "margin": 0.8879993515946352,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "03206.jpg",
+      "expected": "Leaf_Scald",
+      "predicted": "Leaf_Scald",
+      "label": "Leaf Scald",
+      "confidence": 0.8545642517476479,
+      "margin": 0.7902850375154149,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01285.jpg",
+      "expected": "Bacterial_Blight",
+      "predicted": "Bacterial_Blight",
+      "label": "Bacterial Leaf Blight",
+      "confidence": 0.8632947332418002,
+      "margin": 0.7737558346135659,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "02570.jpg",
+      "expected": "Healthy",
+      "predicted": "Healthy",
+      "label": "Healthy",
+      "confidence": 0.8815305305543419,
+      "margin": 0.8600779567656038,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01270.jpg",
+      "expected": "Bacterial_Blight",
+      "predicted": "Bacterial_Blight",
+      "label": "Bacterial Leaf Blight",
+      "confidence": 0.8847324495807561,
+      "margin": 0.8693368728418127,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "03225.jpg",
+      "expected": "Leaf_Scald",
+      "predicted": "Leaf_Scald",
+      "label": "Leaf Scald",
+      "confidence": 0.9543823020043738,
+      "margin": 0.9437448780475602,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "02560.jpg",
+      "expected": "Healthy",
+      "predicted": "Healthy",
+      "label": "Healthy",
+      "confidence": 0.9114089085734163,
+      "margin": 0.8966869260880695,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "03222.jpg",
+      "expected": "Leaf_Scald",
+      "predicted": "Leaf_Scald",
+      "label": "Leaf Scald",
+      "confidence": 0.9583091104673673,
+      "margin": 0.9538050743174059,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01277.jpg",
+      "expected": "Bacterial_Blight",
+      "predicted": "Bacterial_Blight",
+      "label": "Bacterial Leaf Blight",
+      "confidence": 0.94533017100685,
+      "margin": 0.9378743427267795,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01282.jpg",
+      "expected": "Bacterial_Blight",
+      "predicted": "Bacterial_Blight",
+      "label": "Bacterial Leaf Blight",
+      "confidence": 0.9417948179034338,
+      "margin": 0.934335406295964,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00015.jpg",
+      "expected": "Leaf_Blast",
+      "predicted": "Leaf_Blast",
+      "label": "Leaf Blast",
+      "confidence": 0.9515623519048799,
+      "margin": 0.9437238187086341,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "03207.jpg",
+      "expected": "Leaf_Scald",
+      "predicted": "Leaf_Scald",
+      "label": "Leaf Scald",
+      "confidence": 0.9641140775962456,
+      "margin": 0.9591303367099798,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00016.jpg",
+      "expected": "Leaf_Blast",
+      "predicted": "Leaf_Blast",
+      "label": "Leaf Blast",
+      "confidence": 0.869536466642977,
+      "margin": 0.8263049175925611,
+      "status": "verified",
+      "quality": "good"
+    },
+    {
+      "file": "01275.jpg",
+      "expected": "Bacterial_Blight",
+      "predicted": "Bacterial_Blight",
+      "label": "Bacterial Leaf Blight",
+      "confidence": 0.9242222457389482,
+      "margin": 0.9156950173321787,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00634.jpg",
+      "expected": "Sheath_Blight",
+      "predicted": "Sheath_Blight",
+      "label": "Sheath Blight",
+      "confidence": 0.9748640293182756,
+      "margin": 0.9703935714501581,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "00006.jpg",
+      "expected": "Leaf_Blast",
+      "predicted": "Leaf_Blast",
+      "label": "Leaf Blast",
+      "confidence": 0.9530751536529415,
+      "margin": 0.9376674691960445,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "03201.jpg",
+      "expected": "Leaf_Scald",
+      "predicted": "Leaf_Scald",
+      "label": "Leaf Scald",
+      "confidence": 0.9405459529084624,
+      "margin": 0.92708653872062,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "03213.jpg",
+      "expected": "Leaf_Scald",
+      "predicted": "Leaf_Scald",
+      "label": "Leaf Scald",
+      "confidence": 0.9207346285292984,
+      "margin": 0.9111675640747281,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "03224.jpg",
+      "expected": "Leaf_Scald",
+      "predicted": "Leaf_Scald",
+      "label": "Leaf Scald",
+      "confidence": 0.939878020297559,
+      "margin": 0.9314778079554922,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "03212.jpg",
+      "expected": "Leaf_Scald",
+      "predicted": "Leaf_Scald",
+      "label": "Leaf Scald",
+      "confidence": 0.9316783830854031,
+      "margin": 0.9187038900095459,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01920.jpg",
+      "expected": "Brown_Spot",
+      "predicted": "Brown_Spot",
+      "label": "Brown Spot",
+      "confidence": 0.8883068518686914,
+      "margin": 0.8700948597553209,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "02551.jpg",
+      "expected": "Healthy",
+      "predicted": "Healthy",
+      "label": "Healthy",
+      "confidence": 0.9072333502190766,
+      "margin": 0.8712275745477,
+      "status": "verified",
+      "quality": "warn"
+    },
+    {
+      "file": "01276.jpg",
+      "expected": "Bacterial_Blight",
+      "predicted": "Bacterial_Blight",
+      "label": "Bacterial Leaf Blight",
+      "confidence": 0.9178087102347281,
+      "margin": 0.8748408584434428,
+      "status": "verified",
+      "quality": "warn"
+    }
+  ]
+}

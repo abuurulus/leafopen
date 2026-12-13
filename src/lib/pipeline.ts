@@ -156,7 +156,10 @@ export async function processImage(input: ProcessInput): Promise<ProcessResult> 
     let prediction;
     let processingError: string | undefined;
     const crop = getCrop(cropScope);
-    const qualityBlocksModel = analysis.quality.level === 'bad';
+    // Only skip the model for a genuinely featureless frame. Blur, low light,
+    // glare and low resolution are quality warnings: inference still runs, and
+    // classifier.ts routes every `bad` capture to review instead of certifying it.
+    const qualityBlocksModel = analysis.quality.issues.some((issue) => issue.code === 'flat');
 
     if (crop?.modelStatus === 'live' && !qualityBlocksModel) {
       try {
@@ -178,8 +181,8 @@ export async function processImage(input: ProcessInput): Promise<ProcessResult> 
     }
 
     let status: Sample['status'];
-    if (analysis.quality.level === 'bad') status = 'unusable';
-    else if (prediction) status = prediction.status;
+    if (prediction) status = prediction.status;
+    else if (qualityBlocksModel) status = 'unusable';
     else status = 'unlabeled';
 
     const journal = buildJournalFlags({

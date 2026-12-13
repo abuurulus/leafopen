@@ -41,11 +41,14 @@ manually labelable and exportable until a validated model exists.
 | Evidence | Result |
 | --- | --- |
 | Upstream held-out test (grouped by leaf, n = 3,984) | **97.09% accuracy**, **94.73% macro-F1** |
-| LeafOpen independent 6-class set (n = 150) | **98.0%** (147/150), 3 adjacent-class errors |
+| LeafOpen independent 6-class set (n = 150), raw ONNX | **98.0%** (147/150), 3 adjacent-class errors |
+| Same 150 images through the production app UI | **99.3%** top-1 (149/150); 145 verified, 144 correct; 5 review; 0 unusable |
 | LeafOpen retrain, same 150-image set | 97.3% (146/150) — **failed promotion**, not shipped |
 | Live field photos (user's Pixel 7 Pro) | **Pending** — the three Drive folders still need to be supplied |
 
-The 98% is not field accuracy. It is a small external sanity check with 25 images per class. A
+Neither external number is field accuracy. They are a small sanity check with 25 images per
+class. The UI run uses front-leaf focus and the review gates; its single accepted error was
+Sheath Blight → Bacterial Blight at 73.9%, and all five review cases happened to be correct. A
 full retraining attempt on the noisier 18-class public set scored 79.1% on its own stricter
 group-aware held-out split (76.3% macro-F1) and failed the promotion gate, so the bootstrap
 checkpoint remains live. Negative results are documented, not hidden: see
@@ -104,13 +107,16 @@ Requirements: Node ≥ 24 (Capacitor CLI requirement), npm. The 16.6 MB model an
 ## Tests
 
 ```bash
-npm test           # 52 unit tests
+npm test           # 55 unit tests
 npx tsc -b         # typecheck
 npm run regression # 60 production checks; needs benchmark images + preview running
+npm run benchmark:ui # 150-image app-level accuracy gate; same prerequisites
 ```
 
 The regression suite drives real uploads, duplicates, manual exclusion, manual relabelling,
 ZIP contents, offline reload and mobile layouts in Chromium. It asserts **zero console errors**.
+The app-level benchmark uploads all 150 external images through the real UI and fails if
+accuracy drops below 95%, any image becomes unusable, or verified precision falls below 95%.
 See [`docs/TESTING.md`](docs/TESTING.md) for every check and the camera proof.
 
 ## Deploy

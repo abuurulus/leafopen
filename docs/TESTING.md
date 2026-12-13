@@ -3,7 +3,7 @@
 LeafOpen is tested at five levels: unit logic, production end-to-end journeys, a real camera
 pipeline, an external labelled benchmark, and Android package inspection. Commands below are run from the repository root.
 
-## 1. Unit tests — 52 passing
+## 1. Unit tests — 55 passing
 
 ```bash
 npm test
@@ -14,6 +14,7 @@ npm test
 | `src/lib/classifier.test.ts` | softmax, gating, confidence/margin, review routing |
 | `src/lib/duplicate.test.ts` | SHA-256 exact duplicates, pHash advisory, manual-exclusion semantics |
 | `src/lib/journal.test.ts` | QC flags, readiness, human review clearing model-review flags |
+| `src/lib/quality.test.ts` | resolution gate: 224 px warns and still classifies, sub-128 px blocks |
 | `src/lib/export.test.ts` | folder names, collisions, manifest/summary CSV, missing blobs |
 
 Vitest 5, Node environment, no network or model needed.
@@ -65,6 +66,7 @@ Saved outputs: `artifacts/downloads/journal-*.zip`,
 | Human label | `docs/screenshots/manual-label.jpg` |
 | Offline reload | `docs/screenshots/offline.jpg` |
 | Field capture (fake camera) | `docs/screenshots/field-capture.jpg` |
+| 150-image app benchmark | `docs/screenshots/benchmark-150.jpg` |
 
 ## 3. Camera pipeline
 
@@ -84,17 +86,33 @@ Verified:
 - quality is **good**, one image is stored, live counts update to 1,
 - the crop/class/label controls remain usable at 412 px width.
 
-## 4. External benchmark — 98.0%
+## 4. External benchmark — 98.0% raw / 99.3% through the UI
 
-| Metric | Result |
-| --- | --- |
-| Images | 150 (25 × 6 classes) |
-| Accuracy | 147/150 = **98.0%** |
-| Errors | 3, all adjacent classes |
-| Source | independent public rice dataset |
+| Metric | Raw ONNX | Production UI |
+| --- | ---: | ---: |
+| Images | 150 (25 × 6 classes) | 150 (25 × 6 classes) |
+| Top-1 accuracy | 147/150 = **98.0%** | 149/150 = **99.3%** |
+| Verified precision | — | 144/145 = **99.31%** |
+| Review | — | 5 (all 5 top-1 labels correct) |
+| Unusable / failed | — | 0 |
+| Speed | — | 150 images in 30.7 s (≈205 ms/image) |
+| Source | independent public rice dataset | same files, production build |
 
-Full method and limitations: [`BENCHMARK.md`](BENCHMARK.md). This is not field accuracy and not
-a substitute for the user's own held-out field photos.
+The UI run uses front-leaf focus and the default 0.60 confidence / 0.25 margin gates. Its single
+accepted error was Sheath Blight → Bacterial Blight at 73.9%. Reproduce with:
+
+```bash
+python training/download_benchmark.py --per-class 25
+npm run build
+npm run preview -- --port 4173 --strictPort
+npm run benchmark:ui
+```
+
+The run also exposed an over-strict quality gate: all 118 of the 224 × 224 images were marked
+`unusable` without inference. The threshold is now 128 px for a hard block and 640 px for a
+warning. A 24-image recheck then classified all 24 correctly, and the full 150-image UI run had
+zero unusable images. Full method and limitations: [`BENCHMARK.md`](BENCHMARK.md). This is not
+field accuracy and not a substitute for the user's own held-out field photos.
 
 ## 5. UI audit
 

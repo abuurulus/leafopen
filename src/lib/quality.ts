@@ -165,19 +165,19 @@ export function analyzePixels(
     });
   }
 
-  if (Math.min(originalWidth, originalHeight) < 300) {
+  if (Math.min(originalWidth, originalHeight) < 128) {
     issues.push({
       code: 'low_resolution',
       label: 'Resolution too low',
       severity: 'bad',
-      detail: 'Under 300 px on the short side; lesions cannot be resolved.',
+      detail: 'Under 128 px on the short side; lesions cannot be resolved.',
     });
   } else if (Math.min(originalWidth, originalHeight) < 640) {
     issues.push({
       code: 'low_resolution',
       label: 'Low resolution',
       severity: 'warn',
-      detail: 'Below 640 px on the short side; fine detail may be missing.',
+      detail: 'Below 640 px on the short side; fine detail may be missing. The model still runs; check the result.',
     });
   }
 

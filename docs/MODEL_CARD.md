@@ -97,9 +97,22 @@ ONNX pipeline:
 | Errors | 3 |
 | Confusions | Sheath Blight → Bacterial Blight; Brown Spot → Narrow Brown Spot; Leaf Scald → Narrow Brown Spot |
 
+The same files were then replayed through the production app UI (quality gate, front-leaf focus,
+confidence 0.60 and top-2 margin 0.25) on 2026-12-13:
+
+| Metric | Result |
+| --- | ---: |
+| Top-1 accuracy | **99.3%** (149/150) |
+| Verified predictions | 145, of which 144 correct (**99.31% precision**) |
+| Routed to review | 5 (all five top-1 labels correct) |
+| Unusable / failed | 0 |
+| Single accepted error | Sheath Blight → Bacterial Blight, 73.9% confidence |
+
 This is an external sanity check, **not field validation**. The dataset is small, its split is
 unknown, and it may share capture conditions with the training collection. The honest field
-benchmark is the user's own photos, scored against human-confirmed labels.
+benchmark is the user's own photos, scored against human-confirmed labels. The app-level run is
+reproduced by `npm run benchmark:ui`; evidence is in
+[`training/experiments/ui-benchmark-2026-12-13/result.json`](../training/experiments/ui-benchmark-2026-12-13/result.json).
 
 ## Preprocessing and gating
 
