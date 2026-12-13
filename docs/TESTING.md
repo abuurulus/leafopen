@@ -1,7 +1,7 @@
 # Testing and proof
 
-LeafOpen is tested at four levels: unit logic, production end-to-end journeys, a real camera
-pipeline, and an external labelled benchmark. Commands below are run from the repository root.
+LeafOpen is tested at five levels: unit logic, production end-to-end journeys, a real camera
+pipeline, an external labelled benchmark, and Android package inspection. Commands below are run from the repository root.
 
 ## 1. Unit tests — 52 passing
 
@@ -102,6 +102,28 @@ a substitute for the user's own held-out field photos.
   six checked mobile routes.
 - Copy is explicit about model coverage: 1 of 37 crops live, 10 verified / 7 beta / 1
   unsupported rice classes, and non-rice crops stored/manual until validated.
+- The privacy policy at `/privacy.html` renders with no console errors and no horizontal
+  overflow at 1280 px and 412 px; Settings → About links to it.
+
+## 6. Android APK
+
+The GitHub Actions workflow builds `assembleDebug`, uploads the artifact and replaces the rolling
+[`android-latest`](https://github.com/abuurulus/leafopen/releases/tag/android-latest) release.
+The published APK was downloaded and inspected with `pyaxmlparser` and `zipfile`:
+
+| Field | Value |
+| --- | --- |
+| Package | `app.leafopen` |
+| Version | `0.1.0` (`versionCode 1`) |
+| Min / target SDK | 26 / 37 |
+| Signing | debug, APK Signature Scheme v2 |
+| Permissions | `CAMERA`, `INTERNET` only |
+| Bundled assets | `index.html`, 16.6 MB `model.onnx`, 14.8 MB ORT WASM, `privacy.html` |
+| Release checksum | `leafopen-debug.apk.sha256` next to the APK |
+
+The WebView camera itself cannot be exercised in CI without a device/emulator; the browser
+camera path is covered by the fake-device run above. The APK is a debug build for field testing,
+not a Play Store upload.
 
 ## Known test limits
 

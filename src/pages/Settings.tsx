@@ -452,7 +452,6 @@ export function SettingsPage() {
             <a
               className="btn btn-ghost btn-sm"
               href="/privacy.html"
-              target="_blank"
               rel="noreferrer"
               style={{ marginTop: 12 }}
             >
