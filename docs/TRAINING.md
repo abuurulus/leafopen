@@ -143,3 +143,20 @@ state.
 - The ONNX manifest includes input config, label order, metrics, parity diff and export date.
 - The app exports its model version and thresholds in every journal manifest, so a published
   folder can be audited later.
+
+## 7. Run log
+
+### 2026-12-13 — rice-v2 on the public 18-folder dataset (negative)
+
+- Kaggle Tesla T4, 11 epochs (best at 8), 13,106 train / 3,381 val / 4,925 test after a
+  conservative group-aware audit: 27,860 decoded, 1,294 exact duplicates collapsed, 5,154
+  near-duplicate label-conflict images dropped.
+- Held-out **79.07% accuracy / 76.31% macro-F1**; external 150-image set **97.3%** (146/150);
+  ONNX parity 1.7e-6.
+- Failed promotion: macro-F1 below 0.9473, five verified classes below 0.85 F1, external below
+  98.0%. `rice-v1` remains live.
+- Evidence: [`experiments/rice-v2/`](experiments/rice-v2/README.md).
+
+The run is reproducible with the Kaggle notebook. The benchmark step initially failed on a
+Hugging Face 429; `download_benchmark.py` now retries with exponential backoff and reuses a
+complete cached manifest, which is also what the CI workflow caches.

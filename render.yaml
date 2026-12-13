@@ -3,6 +3,9 @@ services:
     runtime: static
     name: leafopen
     branch: main
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
     buildCommand: npm ci && npm run build
     staticPublishPath: dist
     routes:

@@ -449,6 +449,15 @@ export function SettingsPage() {
               LeafOpen is a field aid, not a laboratory diagnosis. Confirm important decisions with
               an agronomist or extension officer.
             </p>
+            <a
+              className="btn btn-ghost btn-sm"
+              href="/privacy.html"
+              target="_blank"
+              rel="noreferrer"
+              style={{ marginTop: 12 }}
+            >
+              <ShieldCheck size={15} /> Privacy policy
+            </a>
           </section>
 
           <div className="danger-zone">

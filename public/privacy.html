@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b2a20" />
+    <meta name="robots" content="index,follow" />
+    <title>Privacy — LeafOpen</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <style>
+      :root {
+        --forest: #0b2a20;
+        --forest-2: #123a2c;
+        --lime: #c8f169;
+        --paper: #f5f1e6;
+        --ink: #17251f;
+        --muted: #5c6b63;
+        --line: #d9d3c3;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: "Manrope", "Segoe UI", system-ui, sans-serif;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+      .bar {
+        background: var(--forest);
+        color: #f4f7f2;
+        padding: 18px 24px;
+      }
+      .bar a {
+        color: #f4f7f2;
+        text-decoration: none;
+        font-weight: 700;
+        letter-spacing: -0.01em;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .bar img { width: 26px; height: 26px; }
+      main { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
+      .eyebrow {
+        font: 600 11px/1.4 "IBM Plex Mono", ui-monospace, monospace;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: #3f6b52;
+      }
+      h1 { font-size: clamp(34px, 6vw, 52px); line-height: 1.05; letter-spacing: -0.035em; margin: 10px 0 8px; }
+      .date { color: var(--muted); font-size: 14px; }
+      h2 { font-size: 20px; letter-spacing: -0.02em; margin: 38px 0 8px; }
+      p, li { color: #2c3b33; font-size: 16px; }
+      ul { padding-left: 22px; }
+      li { margin: 6px 0; }
+      .card {
+        background: #fffdf7;
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 22px 24px;
+        margin: 22px 0;
+      }
+      .card strong { color: var(--forest); }
+      code {
+        font-family: "IBM Plex Mono", ui-monospace, monospace;
+        font-size: 13px;
+        background: #ece7d8;
+        border-radius: 5px;
+        padding: 2px 6px;
+      }
+      a { color: #1c5c43; }
+      footer { border-top: 1px solid var(--line); margin-top: 48px; padding-top: 18px; color: var(--muted); font-size: 13px; }
+    </style>
+  </head>
+  <body>
+    <div class="bar">
+      <a href="/"><img src="/favicon.svg" alt="" /> LeafOpen</a>
+    </div>
+    <main>
+      <div class="eyebrow">Privacy · on-device by design</div>
+      <h1>Your photos stay on your phone.</h1>
+      <p class="date">Effective 13 December 2026 · LeafOpen 0.1.0</p>
+
+      <div class="card">
+        <strong>Short version.</strong> LeafOpen has no account, no analytics, no advertising and no
+        image upload. Photos, labels, sessions and exports are created and stored on your device.
+        Inference runs locally with a bundled ONNX model.
+      </div>
+
+      <h2>What LeafOpen stores</h2>
+      <ul>
+        <li><strong>Photos</strong> — the images you capture or choose, in the browser/WebView's
+          origin-private file system (OPFS) on your device.</li>
+        <li><strong>Predictions and labels</strong> — class, confidence, top-2 margin, quality flags,
+          duplicate hash and your manual corrections, in IndexedDB.</li>
+        <li><strong>Settings</strong> — confidence and margin thresholds, session preferences and
+          display options, in local storage.</li>
+      </ul>
+      <p>None of this is sent to a LeafOpen server. There is no LeafOpen account system.</p>
+
+      <h2>Camera and permissions</h2>
+      <p>
+        Camera access is requested only when you open <em>Field capture</em> and press the shutter.
+        The web build uses the browser's camera permission; the Android build declares
+        <code>android.permission.CAMERA</code>. LeafOpen does not request location, microphone,
+        contacts or background camera access.
+      </p>
+
+      <h2>Model and network</h2>
+      <p>
+        The 16.6 MB rice model and the ONNX Runtime WASM files are bundled with the app. After the
+        first load they are cached, and the app works offline. New model versions or app updates may
+        be downloaded from the hosting provider when you are online.
+      </p>
+
+      <h2>Hosting logs</h2>
+      <p>
+        The web version is served as static files by Render (or any static host you choose). Like
+        any web server, the host may record standard request metadata such as IP address, user agent
+        and timestamp for security and operations. LeafOpen does not add cookies, trackers or
+        analytics, and the host never receives your photos or labels.
+      </p>
+
+      <h2>Exports and sharing</h2>
+      <p>
+        A journal export is generated locally as a ZIP file and saved through your browser or
+        Android share sheet. If you send that ZIP to someone, you are choosing to share its photos,
+        labels and manifest. LeafOpen does not upload it for you.
+      </p>
+
+      <h2>Deleting your data</h2>
+      <p>
+        Use <em>Settings → Clear all local data</em> to delete every session, photo, label and
+        preference stored by the app. Uninstalling the app or clearing the site's storage has the
+        same effect. Exported ZIP files live wherever you saved them and must be deleted separately.
+      </p>
+
+      <h2>Children</h2>
+      <p>
+        LeafOpen is a field and educational tool for crop diagnosis. It is not directed at children
+        under 13 and does not knowingly collect personal information from anyone.
+      </p>
+
+      <h2>Not a medical or diagnostic device</h2>
+      <p>
+        LeafOpen is decision support for crop triage, not a laboratory diagnosis or a substitute for
+        an agronomist. Do not base pesticide, fungicide or regulatory decisions on a single
+        prediction.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        Questions or a privacy concern: open an issue at
+        <a href="https://github.com/abuurulus/leafopen/issues">github.com/abuurulus/leafopen/issues</a>.
+      </p>
+
+      <footer>
+        LeafOpen is open source (MIT application code; the rice bootstrap weights are Apache-2.0).
+        <a href="/">Return to the app</a>.
+      </footer>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,3039 @@
+{
+  "dataset": "Project-AgML/rice_leaf_disease_classification (external set, 6 classes)",
+  "model": "training\\kaggle\\rice-v2\\export\\model.onnx",
+  "images": 150,
+  "accuracy": 0.9733333333333334,
+  "byClass": {
+    "Leaf Blast": {
+      "total": 25,
+      "correct": 25
+    },
+    "Sheath Blight": {
+      "total": 25,
+      "correct": 24
+    },
+    "Bacterial Blight": {
+      "total": 25,
+      "correct": 25
+    },
+    "Brown Spot": {
+      "total": 25,
+      "correct": 23
+    },
+    "Healthy": {
+      "total": 25,
+      "correct": 25
+    },
+    "Leaf Scald": {
+      "total": 25,
+      "correct": 24
+    }
+  },
+  "confusions": {
+    "Sheath Blight -> Leaf Blast": 1,
+    "Brown Spot -> Narrow Brown Spot": 2,
+    "Leaf Scald -> Narrow Brown Spot": 1
+  },
+  "results": [
+    {
+      "file": "Leaf_Blast/00000.jpg",
+      "truth": "Leaf Blast",
+      "pred": "Leaf Blast",
+      "confidence": 0.9229103326797485,
+      "top3": [
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.9229103326797485
+        },
+        {
+          "label": "Narrow Brown Spot",
+          "confidence": 0.011021682992577553
+        },
+        {
+          "label": "Stem Rot",
+          "confidence": 0.007636898662894964
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Blast/00001.jpg",
+      "truth": "Leaf Blast",
+      "pred": "Leaf Blast",
+      "confidence": 0.5457382202148438,
+      "top3": [
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.5457382202148438
+        },
+        {
+          "label": "Brown Spot",
+          "confidence": 0.11213620752096176
+        },
+        {
+          "label": "Narrow Brown Spot",
+          "confidence": 0.094094417989254
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Blast/00002.jpg",
+      "truth": "Leaf Blast",
+      "pred": "Leaf Blast",
+      "confidence": 0.8288091421127319,
+      "top3": [
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.8288091421127319
+        },
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.02770245261490345
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.02218833938241005
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Blast/00003.jpg",
+      "truth": "Leaf Blast",
+      "pred": "Leaf Blast",
+      "confidence": 0.9568820595741272,
+      "top3": [
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.9568820595741272
+        },
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.011111914180219173
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.006200559437274933
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Blast/00004.jpg",
+      "truth": "Leaf Blast",
+      "pred": "Leaf Blast",
+      "confidence": 0.9538589119911194,
+      "top3": [
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.9538589119911194
+        },
+        {
+          "label": "False Smut",
+          "confidence": 0.006141783203929663
+        },
+        {
+          "label": "Tungro",
+          "confidence": 0.005010566674172878
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Blast/00005.jpg",
+      "truth": "Leaf Blast",
+      "pred": "Leaf Blast",
+      "confidence": 0.9343639016151428,
+      "top3": [
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.9343639016151428
+        },
+        {
+          "label": "Tungro",
+          "confidence": 0.0075738816522061825
+        },
+        {
+          "label": "Grassy Stunt Virus",
+          "confidence": 0.006423488259315491
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Blast/00006.jpg",
+      "truth": "Leaf Blast",
+      "pred": "Leaf Blast",
+      "confidence": 0.9606663584709167,
+      "top3": [
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.9606663584709167
+        },
+        {
+          "label": "False Smut",
+          "confidence": 0.0071382117457687855
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.005500842817127705
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Blast/00007.jpg",
+      "truth": "Leaf Blast",
+      "pred": "Leaf Blast",
+      "confidence": 0.6511011123657227,
+      "top3": [
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.6511011123657227
+        },
+        {
+          "label": "Healthy",
+          "confidence": 0.09176989644765854
+        },
+        {
+          "label": "Bacterial Streak",
+          "confidence": 0.035170458257198334
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Blast/00008.jpg",
+      "truth": "Leaf Blast",
+      "pred": "Leaf Blast",
+      "confidence": 0.9545173645019531,
+      "top3": [
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.9545173645019531
+        },
+        {
+          "label": "Grassy Stunt Virus",
+          "confidence": 0.005805800668895245
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.004055957775563002
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Blast/00009.jpg",
+      "truth": "Leaf Blast",
+      "pred": "Leaf Blast",
+      "confidence": 0.9614051580429077,
+      "top3": [
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.9614051580429077
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.0056803966872394085
+        },
+        {
+          "label": "Tungro",
+          "confidence": 0.003704537870362401
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Blast/00010.jpg",
+      "truth": "Leaf Blast",
+      "pred": "Leaf Blast",
+      "confidence": 0.8376198410987854,
+      "top3": [
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.8376198410987854
+        },
+        {
+          "label": "Ragged Stunt Virus",
+          "confidence": 0.023451028391718864
+        },
+        {
+          "label": "False Smut",
+          "confidence": 0.019074657931923866
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Blast/00011.jpg",
+      "truth": "Leaf Blast",
+      "pred": "Leaf Blast",
+      "confidence": 0.9465401768684387,
+      "top3": [
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.9465401768684387
+        },
+        {
+          "label": "Narrow Brown Spot",
+          "confidence": 0.006842927075922489
+        },
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.00434392224997282
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Blast/00012.jpg",
+      "truth": "Leaf Blast",
+      "pred": "Leaf Blast",
+      "confidence": 0.9209185242652893,
+      "top3": [
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.9209185242652893
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.008940483443439007
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.00805795006453991
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Blast/00013.jpg",
+      "truth": "Leaf Blast",
+      "pred": "Leaf Blast",
+      "confidence": 0.8960543274879456,
+      "top3": [
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.8960543274879456
+        },
+        {
+          "label": "Healthy",
+          "confidence": 0.01814613863825798
+        },
+        {
+          "label": "False Smut",
+          "confidence": 0.011407168582081795
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Blast/00014.jpg",
+      "truth": "Leaf Blast",
+      "pred": "Leaf Blast",
+      "confidence": 0.9184466600418091,
+      "top3": [
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.9184466600418091
+        },
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.016962284222245216
+        },
+        {
+          "label": "Grassy Stunt Virus",
+          "confidence": 0.010657926090061665
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Blast/00015.jpg",
+      "truth": "Leaf Blast",
+      "pred": "Leaf Blast",
+      "confidence": 0.9608902931213379,
+      "top3": [
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.9608902931213379
+        },
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.006352889817208052
+        },
+        {
+          "label": "Sheath Rot",
+          "confidence": 0.005393245257437229
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Blast/00016.jpg",
+      "truth": "Leaf Blast",
+      "pred": "Leaf Blast",
+      "confidence": 0.7548270225524902,
+      "top3": [
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.7548270225524902
+        },
+        {
+          "label": "Brown Spot",
+          "confidence": 0.05765550583600998
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.03930988907814026
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Blast/00017.jpg",
+      "truth": "Leaf Blast",
+      "pred": "Leaf Blast",
+      "confidence": 0.8988780975341797,
+      "top3": [
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.8988780975341797
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.025957539677619934
+        },
+        {
+          "label": "Bakanae",
+          "confidence": 0.010535335168242455
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Blast/00018.jpg",
+      "truth": "Leaf Blast",
+      "pred": "Leaf Blast",
+      "confidence": 0.8580536842346191,
+      "top3": [
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.8580536842346191
+        },
+        {
+          "label": "Brown Spot",
+          "confidence": 0.02740093506872654
+        },
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.0213779229670763
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Blast/00019.jpg",
+      "truth": "Leaf Blast",
+      "pred": "Leaf Blast",
+      "confidence": 0.7010073661804199,
+      "top3": [
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.7010073661804199
+        },
+        {
+          "label": "Brown Spot",
+          "confidence": 0.13770967721939087
+        },
+        {
+          "label": "Narrow Brown Spot",
+          "confidence": 0.027663106098771095
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Blast/00020.jpg",
+      "truth": "Leaf Blast",
+      "pred": "Leaf Blast",
+      "confidence": 0.8659670352935791,
+      "top3": [
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.8659670352935791
+        },
+        {
+          "label": "Narrow Brown Spot",
+          "confidence": 0.018755469471216202
+        },
+        {
+          "label": "Stem Rot",
+          "confidence": 0.01584404893219471
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Blast/00021.jpg",
+      "truth": "Leaf Blast",
+      "pred": "Leaf Blast",
+      "confidence": 0.8204271793365479,
+      "top3": [
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.8204271793365479
+        },
+        {
+          "label": "Brown Spot",
+          "confidence": 0.03162449225783348
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.015433982014656067
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Blast/00022.jpg",
+      "truth": "Leaf Blast",
+      "pred": "Leaf Blast",
+      "confidence": 0.8793332576751709,
+      "top3": [
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.8793332576751709
+        },
+        {
+          "label": "Narrow Brown Spot",
+          "confidence": 0.052463967353105545
+        },
+        {
+          "label": "Sheath Rot",
+          "confidence": 0.007621687836945057
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Blast/00023.jpg",
+      "truth": "Leaf Blast",
+      "pred": "Leaf Blast",
+      "confidence": 0.8492535352706909,
+      "top3": [
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.8492535352706909
+        },
+        {
+          "label": "Narrow Brown Spot",
+          "confidence": 0.022007456049323082
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.017758827656507492
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Blast/00024.jpg",
+      "truth": "Leaf Blast",
+      "pred": "Leaf Blast",
+      "confidence": 0.9513220191001892,
+      "top3": [
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.9513220191001892
+        },
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.010710534639656544
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.008552374318242073
+        }
+      ]
+    },
+    {
+      "file": "Sheath_Blight/00634.jpg",
+      "truth": "Sheath Blight",
+      "pred": "Sheath Blight",
+      "confidence": 0.9460824131965637,
+      "top3": [
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.9460824131965637
+        },
+        {
+          "label": "Brown Spot",
+          "confidence": 0.011814797297120094
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.0068778591230511665
+        }
+      ]
+    },
+    {
+      "file": "Sheath_Blight/00635.jpg",
+      "truth": "Sheath Blight",
+      "pred": "Sheath Blight",
+      "confidence": 0.9123339653015137,
+      "top3": [
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.9123339653015137
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.013375704176723957
+        },
+        {
+          "label": "Bakanae",
+          "confidence": 0.012547404505312443
+        }
+      ]
+    },
+    {
+      "file": "Sheath_Blight/00636.jpg",
+      "truth": "Sheath Blight",
+      "pred": "Sheath Blight",
+      "confidence": 0.894489049911499,
+      "top3": [
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.894489049911499
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.02747110277414322
+        },
+        {
+          "label": "Grassy Stunt Virus",
+          "confidence": 0.013557718135416508
+        }
+      ]
+    },
+    {
+      "file": "Sheath_Blight/00637.jpg",
+      "truth": "Sheath Blight",
+      "pred": "Sheath Blight",
+      "confidence": 0.985958993434906,
+      "top3": [
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.985958993434906
+        },
+        {
+          "label": "Stem Rot",
+          "confidence": 0.0025589882861822844
+        },
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.00168301269877702
+        }
+      ]
+    },
+    {
+      "file": "Sheath_Blight/00638.jpg",
+      "truth": "Sheath Blight",
+      "pred": "Sheath Blight",
+      "confidence": 0.9561641812324524,
+      "top3": [
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.9561641812324524
+        },
+        {
+          "label": "Narrow Brown Spot",
+          "confidence": 0.006580948829650879
+        },
+        {
+          "label": "Neck Blast",
+          "confidence": 0.005367377772927284
+        }
+      ]
+    },
+    {
+      "file": "Sheath_Blight/00639.jpg",
+      "truth": "Sheath Blight",
+      "pred": "Sheath Blight",
+      "confidence": 0.9156448841094971,
+      "top3": [
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.9156448841094971
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.01234869658946991
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.009222602471709251
+        }
+      ]
+    },
+    {
+      "file": "Sheath_Blight/00640.jpg",
+      "truth": "Sheath Blight",
+      "pred": "Sheath Blight",
+      "confidence": 0.6800225377082825,
+      "top3": [
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.6800225377082825
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.056597523391246796
+        },
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.033964406698942184
+        }
+      ]
+    },
+    {
+      "file": "Sheath_Blight/00641.jpg",
+      "truth": "Sheath Blight",
+      "pred": "Sheath Blight",
+      "confidence": 0.6857650279998779,
+      "top3": [
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.6857650279998779
+        },
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.09855668246746063
+        },
+        {
+          "label": "False Smut",
+          "confidence": 0.031578853726387024
+        }
+      ]
+    },
+    {
+      "file": "Sheath_Blight/00642.jpg",
+      "truth": "Sheath Blight",
+      "pred": "Sheath Blight",
+      "confidence": 0.5921049118041992,
+      "top3": [
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.5921049118041992
+        },
+        {
+          "label": "Narrow Brown Spot",
+          "confidence": 0.07628466188907623
+        },
+        {
+          "label": "False Smut",
+          "confidence": 0.067206472158432
+        }
+      ]
+    },
+    {
+      "file": "Sheath_Blight/00643.jpg",
+      "truth": "Sheath Blight",
+      "pred": "Sheath Blight",
+      "confidence": 0.9316673278808594,
+      "top3": [
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.9316673278808594
+        },
+        {
+          "label": "Ragged Stunt Virus",
+          "confidence": 0.009879489429295063
+        },
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.007465232629328966
+        }
+      ]
+    },
+    {
+      "file": "Sheath_Blight/00644.jpg",
+      "truth": "Sheath Blight",
+      "pred": "Sheath Blight",
+      "confidence": 0.939448356628418,
+      "top3": [
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.939448356628418
+        },
+        {
+          "label": "Healthy",
+          "confidence": 0.01061085145920515
+        },
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.0066186063922941685
+        }
+      ]
+    },
+    {
+      "file": "Sheath_Blight/00645.jpg",
+      "truth": "Sheath Blight",
+      "pred": "Sheath Blight",
+      "confidence": 0.86162269115448,
+      "top3": [
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.86162269115448
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.029385888949036598
+        },
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.015192669816315174
+        }
+      ]
+    },
+    {
+      "file": "Sheath_Blight/00646.jpg",
+      "truth": "Sheath Blight",
+      "pred": "Sheath Blight",
+      "confidence": 0.5679653882980347,
+      "top3": [
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.5679653882980347
+        },
+        {
+          "label": "Narrow Brown Spot",
+          "confidence": 0.12834417819976807
+        },
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.10431694984436035
+        }
+      ]
+    },
+    {
+      "file": "Sheath_Blight/00647.jpg",
+      "truth": "Sheath Blight",
+      "pred": "Sheath Blight",
+      "confidence": 0.9046937227249146,
+      "top3": [
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.9046937227249146
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.016841067001223564
+        },
+        {
+          "label": "Narrow Brown Spot",
+          "confidence": 0.013359405100345612
+        }
+      ]
+    },
+    {
+      "file": "Sheath_Blight/00648.jpg",
+      "truth": "Sheath Blight",
+      "pred": "Sheath Blight",
+      "confidence": 0.893269956111908,
+      "top3": [
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.893269956111908
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.012432903982698917
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.010939067229628563
+        }
+      ]
+    },
+    {
+      "file": "Sheath_Blight/00649.jpg",
+      "truth": "Sheath Blight",
+      "pred": "Sheath Blight",
+      "confidence": 0.8360347747802734,
+      "top3": [
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.8360347747802734
+        },
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.024583008140325546
+        },
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.022978302091360092
+        }
+      ]
+    },
+    {
+      "file": "Sheath_Blight/00650.jpg",
+      "truth": "Sheath Blight",
+      "pred": "Sheath Blight",
+      "confidence": 0.751197338104248,
+      "top3": [
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.751197338104248
+        },
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.05104944854974747
+        },
+        {
+          "label": "Stem Rot",
+          "confidence": 0.03128841519355774
+        }
+      ]
+    },
+    {
+      "file": "Sheath_Blight/00651.jpg",
+      "truth": "Sheath Blight",
+      "pred": "Sheath Blight",
+      "confidence": 0.7893795967102051,
+      "top3": [
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.7893795967102051
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.10544727742671967
+        },
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.03944942727684975
+        }
+      ]
+    },
+    {
+      "file": "Sheath_Blight/00652.jpg",
+      "truth": "Sheath Blight",
+      "pred": "Sheath Blight",
+      "confidence": 0.9684737920761108,
+      "top3": [
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.9684737920761108
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.004896120633929968
+        },
+        {
+          "label": "Grassy Stunt Virus",
+          "confidence": 0.00323762116022408
+        }
+      ]
+    },
+    {
+      "file": "Sheath_Blight/00653.jpg",
+      "truth": "Sheath Blight",
+      "pred": "Sheath Blight",
+      "confidence": 0.966688871383667,
+      "top3": [
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.966688871383667
+        },
+        {
+          "label": "False Smut",
+          "confidence": 0.005254555493593216
+        },
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.005010521505028009
+        }
+      ]
+    },
+    {
+      "file": "Sheath_Blight/00654.jpg",
+      "truth": "Sheath Blight",
+      "pred": "Sheath Blight",
+      "confidence": 0.7839446067810059,
+      "top3": [
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.7839446067810059
+        },
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.045733097940683365
+        },
+        {
+          "label": "Ragged Stunt Virus",
+          "confidence": 0.03139893710613251
+        }
+      ]
+    },
+    {
+      "file": "Sheath_Blight/00655.jpg",
+      "truth": "Sheath Blight",
+      "pred": "Leaf Blast",
+      "confidence": 0.28378668427467346,
+      "top3": [
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.28378668427467346
+        },
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.17907056212425232
+        },
+        {
+          "label": "Narrow Brown Spot",
+          "confidence": 0.11132580041885376
+        }
+      ]
+    },
+    {
+      "file": "Sheath_Blight/00656.jpg",
+      "truth": "Sheath Blight",
+      "pred": "Sheath Blight",
+      "confidence": 0.7292522192001343,
+      "top3": [
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.7292522192001343
+        },
+        {
+          "label": "Neck Blast",
+          "confidence": 0.030953526496887207
+        },
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.028286973014473915
+        }
+      ]
+    },
+    {
+      "file": "Sheath_Blight/00657.jpg",
+      "truth": "Sheath Blight",
+      "pred": "Sheath Blight",
+      "confidence": 0.9415772557258606,
+      "top3": [
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.9415772557258606
+        },
+        {
+          "label": "Narrow Brown Spot",
+          "confidence": 0.023931315168738365
+        },
+        {
+          "label": "Grassy Stunt Virus",
+          "confidence": 0.007122298236936331
+        }
+      ]
+    },
+    {
+      "file": "Sheath_Blight/00658.jpg",
+      "truth": "Sheath Blight",
+      "pred": "Sheath Blight",
+      "confidence": 0.9049224853515625,
+      "top3": [
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.9049224853515625
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.022050919011235237
+        },
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.012224476784467697
+        }
+      ]
+    },
+    {
+      "file": "Bacterial_Blight/01266.jpg",
+      "truth": "Bacterial Blight",
+      "pred": "Bacterial Blight",
+      "confidence": 0.9642711281776428,
+      "top3": [
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.9642711281776428
+        },
+        {
+          "label": "Neck Blast",
+          "confidence": 0.007024405989795923
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.0037669965531677008
+        }
+      ]
+    },
+    {
+      "file": "Bacterial_Blight/01267.jpg",
+      "truth": "Bacterial Blight",
+      "pred": "Bacterial Blight",
+      "confidence": 0.9646788239479065,
+      "top3": [
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.9646788239479065
+        },
+        {
+          "label": "Sheath Rot",
+          "confidence": 0.005685412324965
+        },
+        {
+          "label": "Healthy",
+          "confidence": 0.0044617014937102795
+        }
+      ]
+    },
+    {
+      "file": "Bacterial_Blight/01268.jpg",
+      "truth": "Bacterial Blight",
+      "pred": "Bacterial Blight",
+      "confidence": 0.9369238615036011,
+      "top3": [
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.9369238615036011
+        },
+        {
+          "label": "Brown Spot",
+          "confidence": 0.008386549539864063
+        },
+        {
+          "label": "Narrow Brown Spot",
+          "confidence": 0.00582844065502286
+        }
+      ]
+    },
+    {
+      "file": "Bacterial_Blight/01269.jpg",
+      "truth": "Bacterial Blight",
+      "pred": "Bacterial Blight",
+      "confidence": 0.9231688976287842,
+      "top3": [
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.9231688976287842
+        },
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.012200219556689262
+        },
+        {
+          "label": "False Smut",
+          "confidence": 0.007896872237324715
+        }
+      ]
+    },
+    {
+      "file": "Bacterial_Blight/01270.jpg",
+      "truth": "Bacterial Blight",
+      "pred": "Bacterial Blight",
+      "confidence": 0.9361371397972107,
+      "top3": [
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.9361371397972107
+        },
+        {
+          "label": "Narrow Brown Spot",
+          "confidence": 0.008564513176679611
+        },
+        {
+          "label": "Bakanae",
+          "confidence": 0.006709064356982708
+        }
+      ]
+    },
+    {
+      "file": "Bacterial_Blight/01271.jpg",
+      "truth": "Bacterial Blight",
+      "pred": "Bacterial Blight",
+      "confidence": 0.8979044556617737,
+      "top3": [
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.8979044556617737
+        },
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.015334028750658035
+        },
+        {
+          "label": "Narrow Brown Spot",
+          "confidence": 0.013832204975187778
+        }
+      ]
+    },
+    {
+      "file": "Bacterial_Blight/01272.jpg",
+      "truth": "Bacterial Blight",
+      "pred": "Bacterial Blight",
+      "confidence": 0.9796513915061951,
+      "top3": [
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.9796513915061951
+        },
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.0023477361537516117
+        },
+        {
+          "label": "Bacterial Streak",
+          "confidence": 0.002039196901023388
+        }
+      ]
+    },
+    {
+      "file": "Bacterial_Blight/01273.jpg",
+      "truth": "Bacterial Blight",
+      "pred": "Bacterial Blight",
+      "confidence": 0.9337173104286194,
+      "top3": [
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.9337173104286194
+        },
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.0183713398873806
+        },
+        {
+          "label": "Tungro",
+          "confidence": 0.007299467455595732
+        }
+      ]
+    },
+    {
+      "file": "Bacterial_Blight/01274.jpg",
+      "truth": "Bacterial Blight",
+      "pred": "Bacterial Blight",
+      "confidence": 0.9654160141944885,
+      "top3": [
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.9654160141944885
+        },
+        {
+          "label": "Sheath Rot",
+          "confidence": 0.005609229672700167
+        },
+        {
+          "label": "Healthy",
+          "confidence": 0.0040604909881949425
+        }
+      ]
+    },
+    {
+      "file": "Bacterial_Blight/01275.jpg",
+      "truth": "Bacterial Blight",
+      "pred": "Bacterial Blight",
+      "confidence": 0.8410205245018005,
+      "top3": [
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.8410205245018005
+        },
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.03907046839594841
+        },
+        {
+          "label": "Narrow Brown Spot",
+          "confidence": 0.02079841122031212
+        }
+      ]
+    },
+    {
+      "file": "Bacterial_Blight/01276.jpg",
+      "truth": "Bacterial Blight",
+      "pred": "Bacterial Blight",
+      "confidence": 0.9782182574272156,
+      "top3": [
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.9782182574272156
+        },
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.006272300146520138
+        },
+        {
+          "label": "Bakanae",
+          "confidence": 0.0029566152952611446
+        }
+      ]
+    },
+    {
+      "file": "Bacterial_Blight/01277.jpg",
+      "truth": "Bacterial Blight",
+      "pred": "Bacterial Blight",
+      "confidence": 0.9730569124221802,
+      "top3": [
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.9730569124221802
+        },
+        {
+          "label": "Sheath Rot",
+          "confidence": 0.0023444609250873327
+        },
+        {
+          "label": "Bacterial Streak",
+          "confidence": 0.0022683977149426937
+        }
+      ]
+    },
+    {
+      "file": "Bacterial_Blight/01278.jpg",
+      "truth": "Bacterial Blight",
+      "pred": "Bacterial Blight",
+      "confidence": 0.93285071849823,
+      "top3": [
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.93285071849823
+        },
+        {
+          "label": "Healthy",
+          "confidence": 0.00627805246040225
+        },
+        {
+          "label": "Tungro",
+          "confidence": 0.005954359658062458
+        }
+      ]
+    },
+    {
+      "file": "Bacterial_Blight/01279.jpg",
+      "truth": "Bacterial Blight",
+      "pred": "Bacterial Blight",
+      "confidence": 0.8231438398361206,
+      "top3": [
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.8231438398361206
+        },
+        {
+          "label": "Healthy",
+          "confidence": 0.040780238807201385
+        },
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.02408195473253727
+        }
+      ]
+    },
+    {
+      "file": "Bacterial_Blight/01280.jpg",
+      "truth": "Bacterial Blight",
+      "pred": "Bacterial Blight",
+      "confidence": 0.9351069927215576,
+      "top3": [
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.9351069927215576
+        },
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.01358750555664301
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.006518772803246975
+        }
+      ]
+    },
+    {
+      "file": "Bacterial_Blight/01281.jpg",
+      "truth": "Bacterial Blight",
+      "pred": "Bacterial Blight",
+      "confidence": 0.9661172032356262,
+      "top3": [
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.9661172032356262
+        },
+        {
+          "label": "Narrow Brown Spot",
+          "confidence": 0.005239634308964014
+        },
+        {
+          "label": "Healthy",
+          "confidence": 0.003846976440399885
+        }
+      ]
+    },
+    {
+      "file": "Bacterial_Blight/01282.jpg",
+      "truth": "Bacterial Blight",
+      "pred": "Bacterial Blight",
+      "confidence": 0.9562075734138489,
+      "top3": [
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.9562075734138489
+        },
+        {
+          "label": "Brown Spot",
+          "confidence": 0.005822551902383566
+        },
+        {
+          "label": "False Smut",
+          "confidence": 0.003949304111301899
+        }
+      ]
+    },
+    {
+      "file": "Bacterial_Blight/01283.jpg",
+      "truth": "Bacterial Blight",
+      "pred": "Bacterial Blight",
+      "confidence": 0.9795839190483093,
+      "top3": [
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.9795839190483093
+        },
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.0026790716219693422
+        },
+        {
+          "label": "Stem Rot",
+          "confidence": 0.0022064484655857086
+        }
+      ]
+    },
+    {
+      "file": "Bacterial_Blight/01284.jpg",
+      "truth": "Bacterial Blight",
+      "pred": "Bacterial Blight",
+      "confidence": 0.9686031341552734,
+      "top3": [
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.9686031341552734
+        },
+        {
+          "label": "Brown Spot",
+          "confidence": 0.004549299366772175
+        },
+        {
+          "label": "Neck Blast",
+          "confidence": 0.004195317625999451
+        }
+      ]
+    },
+    {
+      "file": "Bacterial_Blight/01285.jpg",
+      "truth": "Bacterial Blight",
+      "pred": "Bacterial Blight",
+      "confidence": 0.6587809920310974,
+      "top3": [
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.6587809920310974
+        },
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.09231249243021011
+        },
+        {
+          "label": "Grassy Stunt Virus",
+          "confidence": 0.027589766308665276
+        }
+      ]
+    },
+    {
+      "file": "Bacterial_Blight/01286.jpg",
+      "truth": "Bacterial Blight",
+      "pred": "Bacterial Blight",
+      "confidence": 0.9819069504737854,
+      "top3": [
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.9819069504737854
+        },
+        {
+          "label": "Brown Spot",
+          "confidence": 0.0021998577285557985
+        },
+        {
+          "label": "Ragged Stunt Virus",
+          "confidence": 0.002168999519199133
+        }
+      ]
+    },
+    {
+      "file": "Bacterial_Blight/01287.jpg",
+      "truth": "Bacterial Blight",
+      "pred": "Bacterial Blight",
+      "confidence": 0.9772162437438965,
+      "top3": [
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.9772162437438965
+        },
+        {
+          "label": "Narrow Brown Spot",
+          "confidence": 0.0052339741960167885
+        },
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.002308666007593274
+        }
+      ]
+    },
+    {
+      "file": "Bacterial_Blight/01288.jpg",
+      "truth": "Bacterial Blight",
+      "pred": "Bacterial Blight",
+      "confidence": 0.9724966287612915,
+      "top3": [
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.9724966287612915
+        },
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.003615841269493103
+        },
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.002816132502630353
+        }
+      ]
+    },
+    {
+      "file": "Bacterial_Blight/01289.jpg",
+      "truth": "Bacterial Blight",
+      "pred": "Bacterial Blight",
+      "confidence": 0.4958973824977875,
+      "top3": [
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.4958973824977875
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.13846798241138458
+        },
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.06374523043632507
+        }
+      ]
+    },
+    {
+      "file": "Bacterial_Blight/01290.jpg",
+      "truth": "Bacterial Blight",
+      "pred": "Bacterial Blight",
+      "confidence": 0.9778913259506226,
+      "top3": [
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.9778913259506226
+        },
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.0037382065784186125
+        },
+        {
+          "label": "Bacterial Streak",
+          "confidence": 0.002431694883853197
+        }
+      ]
+    },
+    {
+      "file": "Brown_Spot/01902.jpg",
+      "truth": "Brown Spot",
+      "pred": "Brown Spot",
+      "confidence": 0.8822746276855469,
+      "top3": [
+        {
+          "label": "Brown Spot",
+          "confidence": 0.8822746276855469
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.03207266703248024
+        },
+        {
+          "label": "Grassy Stunt Virus",
+          "confidence": 0.011226360686123371
+        }
+      ]
+    },
+    {
+      "file": "Brown_Spot/01903.jpg",
+      "truth": "Brown Spot",
+      "pred": "Brown Spot",
+      "confidence": 0.9666264653205872,
+      "top3": [
+        {
+          "label": "Brown Spot",
+          "confidence": 0.9666264653205872
+        },
+        {
+          "label": "Sheath Rot",
+          "confidence": 0.005963371135294437
+        },
+        {
+          "label": "Healthy",
+          "confidence": 0.0054828752763569355
+        }
+      ]
+    },
+    {
+      "file": "Brown_Spot/01904.jpg",
+      "truth": "Brown Spot",
+      "pred": "Brown Spot",
+      "confidence": 0.9606671333312988,
+      "top3": [
+        {
+          "label": "Brown Spot",
+          "confidence": 0.9606671333312988
+        },
+        {
+          "label": "False Smut",
+          "confidence": 0.005580739118158817
+        },
+        {
+          "label": "Grassy Stunt Virus",
+          "confidence": 0.004203539341688156
+        }
+      ]
+    },
+    {
+      "file": "Brown_Spot/01905.jpg",
+      "truth": "Brown Spot",
+      "pred": "Brown Spot",
+      "confidence": 0.7977380156517029,
+      "top3": [
+        {
+          "label": "Brown Spot",
+          "confidence": 0.7977380156517029
+        },
+        {
+          "label": "Healthy",
+          "confidence": 0.07069522142410278
+        },
+        {
+          "label": "False Smut",
+          "confidence": 0.017739903181791306
+        }
+      ]
+    },
+    {
+      "file": "Brown_Spot/01906.jpg",
+      "truth": "Brown Spot",
+      "pred": "Brown Spot",
+      "confidence": 0.9137372970581055,
+      "top3": [
+        {
+          "label": "Brown Spot",
+          "confidence": 0.9137372970581055
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.011699387803673744
+        },
+        {
+          "label": "Neck Blast",
+          "confidence": 0.01140337623655796
+        }
+      ]
+    },
+    {
+      "file": "Brown_Spot/01907.jpg",
+      "truth": "Brown Spot",
+      "pred": "Brown Spot",
+      "confidence": 0.9771824479103088,
+      "top3": [
+        {
+          "label": "Brown Spot",
+          "confidence": 0.9771824479103088
+        },
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.0035775508731603622
+        },
+        {
+          "label": "False Smut",
+          "confidence": 0.002953976159915328
+        }
+      ]
+    },
+    {
+      "file": "Brown_Spot/01908.jpg",
+      "truth": "Brown Spot",
+      "pred": "Brown Spot",
+      "confidence": 0.8899968862533569,
+      "top3": [
+        {
+          "label": "Brown Spot",
+          "confidence": 0.8899968862533569
+        },
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.01723749376833439
+        },
+        {
+          "label": "False Smut",
+          "confidence": 0.015875043347477913
+        }
+      ]
+    },
+    {
+      "file": "Brown_Spot/01909.jpg",
+      "truth": "Brown Spot",
+      "pred": "Brown Spot",
+      "confidence": 0.8455336689949036,
+      "top3": [
+        {
+          "label": "Brown Spot",
+          "confidence": 0.8455336689949036
+        },
+        {
+          "label": "Healthy",
+          "confidence": 0.029791241511702538
+        },
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.02069837413728237
+        }
+      ]
+    },
+    {
+      "file": "Brown_Spot/01910.jpg",
+      "truth": "Brown Spot",
+      "pred": "Brown Spot",
+      "confidence": 0.9380136132240295,
+      "top3": [
+        {
+          "label": "Brown Spot",
+          "confidence": 0.9380136132240295
+        },
+        {
+          "label": "Neck Blast",
+          "confidence": 0.007811198476701975
+        },
+        {
+          "label": "Tungro",
+          "confidence": 0.006317788269370794
+        }
+      ]
+    },
+    {
+      "file": "Brown_Spot/01911.jpg",
+      "truth": "Brown Spot",
+      "pred": "Brown Spot",
+      "confidence": 0.9680326581001282,
+      "top3": [
+        {
+          "label": "Brown Spot",
+          "confidence": 0.9680326581001282
+        },
+        {
+          "label": "Healthy",
+          "confidence": 0.006033353507518768
+        },
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.004447489976882935
+        }
+      ]
+    },
+    {
+      "file": "Brown_Spot/01912.jpg",
+      "truth": "Brown Spot",
+      "pred": "Brown Spot",
+      "confidence": 0.8850037455558777,
+      "top3": [
+        {
+          "label": "Brown Spot",
+          "confidence": 0.8850037455558777
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.01643284410238266
+        },
+        {
+          "label": "Neck Blast",
+          "confidence": 0.010202842764556408
+        }
+      ]
+    },
+    {
+      "file": "Brown_Spot/01913.jpg",
+      "truth": "Brown Spot",
+      "pred": "Narrow Brown Spot",
+      "confidence": 0.8440882563591003,
+      "top3": [
+        {
+          "label": "Narrow Brown Spot",
+          "confidence": 0.8440882563591003
+        },
+        {
+          "label": "Brown Spot",
+          "confidence": 0.07771086692810059
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.011476346291601658
+        }
+      ]
+    },
+    {
+      "file": "Brown_Spot/01914.jpg",
+      "truth": "Brown Spot",
+      "pred": "Brown Spot",
+      "confidence": 0.9082282781600952,
+      "top3": [
+        {
+          "label": "Brown Spot",
+          "confidence": 0.9082282781600952
+        },
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.011603317223489285
+        },
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.011104348115622997
+        }
+      ]
+    },
+    {
+      "file": "Brown_Spot/01915.jpg",
+      "truth": "Brown Spot",
+      "pred": "Brown Spot",
+      "confidence": 0.7306625247001648,
+      "top3": [
+        {
+          "label": "Brown Spot",
+          "confidence": 0.7306625247001648
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.07046015560626984
+        },
+        {
+          "label": "Bacterial Streak",
+          "confidence": 0.036573391407728195
+        }
+      ]
+    },
+    {
+      "file": "Brown_Spot/01916.jpg",
+      "truth": "Brown Spot",
+      "pred": "Brown Spot",
+      "confidence": 0.9268390536308289,
+      "top3": [
+        {
+          "label": "Brown Spot",
+          "confidence": 0.9268390536308289
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.007459266111254692
+        },
+        {
+          "label": "Bacterial Streak",
+          "confidence": 0.007257501594722271
+        }
+      ]
+    },
+    {
+      "file": "Brown_Spot/01917.jpg",
+      "truth": "Brown Spot",
+      "pred": "Brown Spot",
+      "confidence": 0.9838451147079468,
+      "top3": [
+        {
+          "label": "Brown Spot",
+          "confidence": 0.9838451147079468
+        },
+        {
+          "label": "Bakanae",
+          "confidence": 0.0024856433738023043
+        },
+        {
+          "label": "Sheath Rot",
+          "confidence": 0.002224662806838751
+        }
+      ]
+    },
+    {
+      "file": "Brown_Spot/01918.jpg",
+      "truth": "Brown Spot",
+      "pred": "Brown Spot",
+      "confidence": 0.9606197476387024,
+      "top3": [
+        {
+          "label": "Brown Spot",
+          "confidence": 0.9606197476387024
+        },
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.0073415180668234825
+        },
+        {
+          "label": "Neck Blast",
+          "confidence": 0.006900514476001263
+        }
+      ]
+    },
+    {
+      "file": "Brown_Spot/01919.jpg",
+      "truth": "Brown Spot",
+      "pred": "Brown Spot",
+      "confidence": 0.9332191348075867,
+      "top3": [
+        {
+          "label": "Brown Spot",
+          "confidence": 0.9332191348075867
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.008125240914523602
+        },
+        {
+          "label": "Grassy Stunt Virus",
+          "confidence": 0.007520436309278011
+        }
+      ]
+    },
+    {
+      "file": "Brown_Spot/01920.jpg",
+      "truth": "Brown Spot",
+      "pred": "Brown Spot",
+      "confidence": 0.9790278077125549,
+      "top3": [
+        {
+          "label": "Brown Spot",
+          "confidence": 0.9790278077125549
+        },
+        {
+          "label": "Ragged Stunt Virus",
+          "confidence": 0.003060678718611598
+        },
+        {
+          "label": "Narrow Brown Spot",
+          "confidence": 0.0024870436172932386
+        }
+      ]
+    },
+    {
+      "file": "Brown_Spot/01921.jpg",
+      "truth": "Brown Spot",
+      "pred": "Brown Spot",
+      "confidence": 0.895229160785675,
+      "top3": [
+        {
+          "label": "Brown Spot",
+          "confidence": 0.895229160785675
+        },
+        {
+          "label": "Healthy",
+          "confidence": 0.017629342153668404
+        },
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.011952796950936317
+        }
+      ]
+    },
+    {
+      "file": "Brown_Spot/01922.jpg",
+      "truth": "Brown Spot",
+      "pred": "Brown Spot",
+      "confidence": 0.9648217558860779,
+      "top3": [
+        {
+          "label": "Brown Spot",
+          "confidence": 0.9648217558860779
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.015242507681250572
+        },
+        {
+          "label": "Stem Rot",
+          "confidence": 0.0029091513715684414
+        }
+      ]
+    },
+    {
+      "file": "Brown_Spot/01923.jpg",
+      "truth": "Brown Spot",
+      "pred": "Brown Spot",
+      "confidence": 0.9797168374061584,
+      "top3": [
+        {
+          "label": "Brown Spot",
+          "confidence": 0.9797168374061584
+        },
+        {
+          "label": "Tungro",
+          "confidence": 0.0035780868493020535
+        },
+        {
+          "label": "Bakanae",
+          "confidence": 0.002356868702918291
+        }
+      ]
+    },
+    {
+      "file": "Brown_Spot/01924.jpg",
+      "truth": "Brown Spot",
+      "pred": "Brown Spot",
+      "confidence": 0.6915282011032104,
+      "top3": [
+        {
+          "label": "Brown Spot",
+          "confidence": 0.6915282011032104
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.23947589099407196
+        },
+        {
+          "label": "Bacterial Streak",
+          "confidence": 0.011728727258741856
+        }
+      ]
+    },
+    {
+      "file": "Brown_Spot/01925.jpg",
+      "truth": "Brown Spot",
+      "pred": "Brown Spot",
+      "confidence": 0.978544294834137,
+      "top3": [
+        {
+          "label": "Brown Spot",
+          "confidence": 0.978544294834137
+        },
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.003002155339345336
+        },
+        {
+          "label": "Healthy",
+          "confidence": 0.0021383443381637335
+        }
+      ]
+    },
+    {
+      "file": "Brown_Spot/01926.jpg",
+      "truth": "Brown Spot",
+      "pred": "Narrow Brown Spot",
+      "confidence": 0.776818037033081,
+      "top3": [
+        {
+          "label": "Narrow Brown Spot",
+          "confidence": 0.776818037033081
+        },
+        {
+          "label": "Brown Spot",
+          "confidence": 0.04859701171517372
+        },
+        {
+          "label": "Grassy Stunt Virus",
+          "confidence": 0.033467113971710205
+        }
+      ]
+    },
+    {
+      "file": "Healthy/02548.jpg",
+      "truth": "Healthy",
+      "pred": "Healthy",
+      "confidence": 0.981447696685791,
+      "top3": [
+        {
+          "label": "Healthy",
+          "confidence": 0.981447696685791
+        },
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.0025768561754375696
+        },
+        {
+          "label": "Ragged Stunt Virus",
+          "confidence": 0.0022188767325133085
+        }
+      ]
+    },
+    {
+      "file": "Healthy/02549.jpg",
+      "truth": "Healthy",
+      "pred": "Healthy",
+      "confidence": 0.9301064014434814,
+      "top3": [
+        {
+          "label": "Healthy",
+          "confidence": 0.9301064014434814
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.01538244727998972
+        },
+        {
+          "label": "Sheath Rot",
+          "confidence": 0.009630315005779266
+        }
+      ]
+    },
+    {
+      "file": "Healthy/02550.jpg",
+      "truth": "Healthy",
+      "pred": "Healthy",
+      "confidence": 0.9485453963279724,
+      "top3": [
+        {
+          "label": "Healthy",
+          "confidence": 0.9485453963279724
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.008540852926671505
+        },
+        {
+          "label": "Sheath Rot",
+          "confidence": 0.007227912079542875
+        }
+      ]
+    },
+    {
+      "file": "Healthy/02551.jpg",
+      "truth": "Healthy",
+      "pred": "Healthy",
+      "confidence": 0.9530337452888489,
+      "top3": [
+        {
+          "label": "Healthy",
+          "confidence": 0.9530337452888489
+        },
+        {
+          "label": "Brown Spot",
+          "confidence": 0.01831815205514431
+        },
+        {
+          "label": "Neck Blast",
+          "confidence": 0.00642846105620265
+        }
+      ]
+    },
+    {
+      "file": "Healthy/02552.jpg",
+      "truth": "Healthy",
+      "pred": "Healthy",
+      "confidence": 0.9009960889816284,
+      "top3": [
+        {
+          "label": "Healthy",
+          "confidence": 0.9009960889816284
+        },
+        {
+          "label": "Grassy Stunt Virus",
+          "confidence": 0.014778031036257744
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.010696971789002419
+        }
+      ]
+    },
+    {
+      "file": "Healthy/02553.jpg",
+      "truth": "Healthy",
+      "pred": "Healthy",
+      "confidence": 0.9592740535736084,
+      "top3": [
+        {
+          "label": "Healthy",
+          "confidence": 0.9592740535736084
+        },
+        {
+          "label": "Tungro",
+          "confidence": 0.004919062368571758
+        },
+        {
+          "label": "Grassy Stunt Virus",
+          "confidence": 0.004582738038152456
+        }
+      ]
+    },
+    {
+      "file": "Healthy/02554.jpg",
+      "truth": "Healthy",
+      "pred": "Healthy",
+      "confidence": 0.9622493386268616,
+      "top3": [
+        {
+          "label": "Healthy",
+          "confidence": 0.9622493386268616
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.005850910674780607
+        },
+        {
+          "label": "Brown Spot",
+          "confidence": 0.005473030265420675
+        }
+      ]
+    },
+    {
+      "file": "Healthy/02555.jpg",
+      "truth": "Healthy",
+      "pred": "Healthy",
+      "confidence": 0.9520796537399292,
+      "top3": [
+        {
+          "label": "Healthy",
+          "confidence": 0.9520796537399292
+        },
+        {
+          "label": "Narrow Brown Spot",
+          "confidence": 0.005609448533505201
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.0039130039513111115
+        }
+      ]
+    },
+    {
+      "file": "Healthy/02556.jpg",
+      "truth": "Healthy",
+      "pred": "Healthy",
+      "confidence": 0.9242725372314453,
+      "top3": [
+        {
+          "label": "Healthy",
+          "confidence": 0.9242725372314453
+        },
+        {
+          "label": "Tungro",
+          "confidence": 0.00792041514068842
+        },
+        {
+          "label": "Ragged Stunt Virus",
+          "confidence": 0.007570704910904169
+        }
+      ]
+    },
+    {
+      "file": "Healthy/02557.jpg",
+      "truth": "Healthy",
+      "pred": "Healthy",
+      "confidence": 0.9343727827072144,
+      "top3": [
+        {
+          "label": "Healthy",
+          "confidence": 0.9343727827072144
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.008626655675470829
+        },
+        {
+          "label": "False Smut",
+          "confidence": 0.007222906686365604
+        }
+      ]
+    },
+    {
+      "file": "Healthy/02558.jpg",
+      "truth": "Healthy",
+      "pred": "Healthy",
+      "confidence": 0.9383523464202881,
+      "top3": [
+        {
+          "label": "Healthy",
+          "confidence": 0.9383523464202881
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.008289479650557041
+        },
+        {
+          "label": "Narrow Brown Spot",
+          "confidence": 0.006320614833384752
+        }
+      ]
+    },
+    {
+      "file": "Healthy/02559.jpg",
+      "truth": "Healthy",
+      "pred": "Healthy",
+      "confidence": 0.952369749546051,
+      "top3": [
+        {
+          "label": "Healthy",
+          "confidence": 0.952369749546051
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.007505928166210651
+        },
+        {
+          "label": "Bacterial Streak",
+          "confidence": 0.007086572237312794
+        }
+      ]
+    },
+    {
+      "file": "Healthy/02560.jpg",
+      "truth": "Healthy",
+      "pred": "Healthy",
+      "confidence": 0.7940132021903992,
+      "top3": [
+        {
+          "label": "Healthy",
+          "confidence": 0.7940132021903992
+        },
+        {
+          "label": "Tungro",
+          "confidence": 0.025812800973653793
+        },
+        {
+          "label": "Grassy Stunt Virus",
+          "confidence": 0.01643463410437107
+        }
+      ]
+    },
+    {
+      "file": "Healthy/02561.jpg",
+      "truth": "Healthy",
+      "pred": "Healthy",
+      "confidence": 0.9145824909210205,
+      "top3": [
+        {
+          "label": "Healthy",
+          "confidence": 0.9145824909210205
+        },
+        {
+          "label": "Bacterial Streak",
+          "confidence": 0.01041383296251297
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.009139110334217548
+        }
+      ]
+    },
+    {
+      "file": "Healthy/02562.jpg",
+      "truth": "Healthy",
+      "pred": "Healthy",
+      "confidence": 0.9485176801681519,
+      "top3": [
+        {
+          "label": "Healthy",
+          "confidence": 0.9485176801681519
+        },
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.005676072556525469
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.004756675101816654
+        }
+      ]
+    },
+    {
+      "file": "Healthy/02563.jpg",
+      "truth": "Healthy",
+      "pred": "Healthy",
+      "confidence": 0.8398393988609314,
+      "top3": [
+        {
+          "label": "Healthy",
+          "confidence": 0.8398393988609314
+        },
+        {
+          "label": "False Smut",
+          "confidence": 0.02921920269727707
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.02814853936433792
+        }
+      ]
+    },
+    {
+      "file": "Healthy/02564.jpg",
+      "truth": "Healthy",
+      "pred": "Healthy",
+      "confidence": 0.9202179312705994,
+      "top3": [
+        {
+          "label": "Healthy",
+          "confidence": 0.9202179312705994
+        },
+        {
+          "label": "Sheath Rot",
+          "confidence": 0.011019743978977203
+        },
+        {
+          "label": "Bakanae",
+          "confidence": 0.009649500250816345
+        }
+      ]
+    },
+    {
+      "file": "Healthy/02565.jpg",
+      "truth": "Healthy",
+      "pred": "Healthy",
+      "confidence": 0.9503557682037354,
+      "top3": [
+        {
+          "label": "Healthy",
+          "confidence": 0.9503557682037354
+        },
+        {
+          "label": "Stem Rot",
+          "confidence": 0.007992020808160305
+        },
+        {
+          "label": "Neck Blast",
+          "confidence": 0.004792338702827692
+        }
+      ]
+    },
+    {
+      "file": "Healthy/02566.jpg",
+      "truth": "Healthy",
+      "pred": "Healthy",
+      "confidence": 0.6794021129608154,
+      "top3": [
+        {
+          "label": "Healthy",
+          "confidence": 0.6794021129608154
+        },
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.04589609056711197
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.03629571571946144
+        }
+      ]
+    },
+    {
+      "file": "Healthy/02567.jpg",
+      "truth": "Healthy",
+      "pred": "Healthy",
+      "confidence": 0.9737600684165955,
+      "top3": [
+        {
+          "label": "Healthy",
+          "confidence": 0.9737600684165955
+        },
+        {
+          "label": "False Smut",
+          "confidence": 0.004799264948815107
+        },
+        {
+          "label": "Neck Blast",
+          "confidence": 0.00306013529188931
+        }
+      ]
+    },
+    {
+      "file": "Healthy/02568.jpg",
+      "truth": "Healthy",
+      "pred": "Healthy",
+      "confidence": 0.95257568359375,
+      "top3": [
+        {
+          "label": "Healthy",
+          "confidence": 0.95257568359375
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.008296833373606205
+        },
+        {
+          "label": "Stem Rot",
+          "confidence": 0.004244995303452015
+        }
+      ]
+    },
+    {
+      "file": "Healthy/02569.jpg",
+      "truth": "Healthy",
+      "pred": "Healthy",
+      "confidence": 0.9278383851051331,
+      "top3": [
+        {
+          "label": "Healthy",
+          "confidence": 0.9278383851051331
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.0105834249407053
+        },
+        {
+          "label": "Grassy Stunt Virus",
+          "confidence": 0.008635696023702621
+        }
+      ]
+    },
+    {
+      "file": "Healthy/02570.jpg",
+      "truth": "Healthy",
+      "pred": "Healthy",
+      "confidence": 0.9313758611679077,
+      "top3": [
+        {
+          "label": "Healthy",
+          "confidence": 0.9313758611679077
+        },
+        {
+          "label": "Bakanae",
+          "confidence": 0.008765233680605888
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.008387419395148754
+        }
+      ]
+    },
+    {
+      "file": "Healthy/02571.jpg",
+      "truth": "Healthy",
+      "pred": "Healthy",
+      "confidence": 0.959733784198761,
+      "top3": [
+        {
+          "label": "Healthy",
+          "confidence": 0.959733784198761
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.011910829693078995
+        },
+        {
+          "label": "Brown Spot",
+          "confidence": 0.005219744052737951
+        }
+      ]
+    },
+    {
+      "file": "Healthy/02572.jpg",
+      "truth": "Healthy",
+      "pred": "Healthy",
+      "confidence": 0.8840528726577759,
+      "top3": [
+        {
+          "label": "Healthy",
+          "confidence": 0.8840528726577759
+        },
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.022095846012234688
+        },
+        {
+          "label": "Bacterial Streak",
+          "confidence": 0.011713656596839428
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Scald/03201.jpg",
+      "truth": "Leaf Scald",
+      "pred": "Leaf Scald",
+      "confidence": 0.9168787598609924,
+      "top3": [
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.9168787598609924
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.01764696277678013
+        },
+        {
+          "label": "Brown Spot",
+          "confidence": 0.010996097698807716
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Scald/03202.jpg",
+      "truth": "Leaf Scald",
+      "pred": "Leaf Scald",
+      "confidence": 0.94642174243927,
+      "top3": [
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.94642174243927
+        },
+        {
+          "label": "Healthy",
+          "confidence": 0.006397702265530825
+        },
+        {
+          "label": "False Smut",
+          "confidence": 0.006316976621747017
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Scald/03203.jpg",
+      "truth": "Leaf Scald",
+      "pred": "Leaf Scald",
+      "confidence": 0.9500638842582703,
+      "top3": [
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.9500638842582703
+        },
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.0072502028197050095
+        },
+        {
+          "label": "Ragged Stunt Virus",
+          "confidence": 0.005352907348424196
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Scald/03204.jpg",
+      "truth": "Leaf Scald",
+      "pred": "Leaf Scald",
+      "confidence": 0.8731933832168579,
+      "top3": [
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.8731933832168579
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.014370070770382881
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.014271784573793411
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Scald/03205.jpg",
+      "truth": "Leaf Scald",
+      "pred": "Leaf Scald",
+      "confidence": 0.9406033158302307,
+      "top3": [
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.9406033158302307
+        },
+        {
+          "label": "Healthy",
+          "confidence": 0.0074536786414682865
+        },
+        {
+          "label": "Ragged Stunt Virus",
+          "confidence": 0.005743648856878281
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Scald/03206.jpg",
+      "truth": "Leaf Scald",
+      "pred": "Leaf Scald",
+      "confidence": 0.8734933137893677,
+      "top3": [
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.8734933137893677
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.030191771686077118
+        },
+        {
+          "label": "Healthy",
+          "confidence": 0.016458557918667793
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Scald/03207.jpg",
+      "truth": "Leaf Scald",
+      "pred": "Leaf Scald",
+      "confidence": 0.8405015468597412,
+      "top3": [
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.8405015468597412
+        },
+        {
+          "label": "Narrow Brown Spot",
+          "confidence": 0.06871918588876724
+        },
+        {
+          "label": "Brown Spot",
+          "confidence": 0.026156479492783546
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Scald/03208.jpg",
+      "truth": "Leaf Scald",
+      "pred": "Narrow Brown Spot",
+      "confidence": 0.48480868339538574,
+      "top3": [
+        {
+          "label": "Narrow Brown Spot",
+          "confidence": 0.48480868339538574
+        },
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.34718793630599976
+        },
+        {
+          "label": "Healthy",
+          "confidence": 0.02594800293445587
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Scald/03209.jpg",
+      "truth": "Leaf Scald",
+      "pred": "Leaf Scald",
+      "confidence": 0.9759804010391235,
+      "top3": [
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.9759804010391235
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.0035179180558770895
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.0034438271541148424
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Scald/03210.jpg",
+      "truth": "Leaf Scald",
+      "pred": "Leaf Scald",
+      "confidence": 0.7246946692466736,
+      "top3": [
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.7246946692466736
+        },
+        {
+          "label": "Brown Spot",
+          "confidence": 0.08524392545223236
+        },
+        {
+          "label": "Healthy",
+          "confidence": 0.046323273330926895
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Scald/03211.jpg",
+      "truth": "Leaf Scald",
+      "pred": "Leaf Scald",
+      "confidence": 0.9692569971084595,
+      "top3": [
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.9692569971084595
+        },
+        {
+          "label": "Narrow Brown Spot",
+          "confidence": 0.009379982016980648
+        },
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.004056302830576897
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Scald/03212.jpg",
+      "truth": "Leaf Scald",
+      "pred": "Leaf Scald",
+      "confidence": 0.929182767868042,
+      "top3": [
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.929182767868042
+        },
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.00972543191164732
+        },
+        {
+          "label": "Healthy",
+          "confidence": 0.009585848078131676
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Scald/03213.jpg",
+      "truth": "Leaf Scald",
+      "pred": "Leaf Scald",
+      "confidence": 0.9197604656219482,
+      "top3": [
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.9197604656219482
+        },
+        {
+          "label": "Brown Spot",
+          "confidence": 0.015917759388685226
+        },
+        {
+          "label": "Ragged Stunt Virus",
+          "confidence": 0.00840707402676344
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Scald/03214.jpg",
+      "truth": "Leaf Scald",
+      "pred": "Leaf Scald",
+      "confidence": 0.812572717666626,
+      "top3": [
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.812572717666626
+        },
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.04584788903594017
+        },
+        {
+          "label": "Brown Spot",
+          "confidence": 0.018493542447686195
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Scald/03215.jpg",
+      "truth": "Leaf Scald",
+      "pred": "Leaf Scald",
+      "confidence": 0.9481127858161926,
+      "top3": [
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.9481127858161926
+        },
+        {
+          "label": "Narrow Brown Spot",
+          "confidence": 0.007963985204696655
+        },
+        {
+          "label": "Grassy Stunt Virus",
+          "confidence": 0.007542660925537348
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Scald/03216.jpg",
+      "truth": "Leaf Scald",
+      "pred": "Leaf Scald",
+      "confidence": 0.8623846769332886,
+      "top3": [
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.8623846769332886
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.02662961184978485
+        },
+        {
+          "label": "Brown Spot",
+          "confidence": 0.018314173445105553
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Scald/03217.jpg",
+      "truth": "Leaf Scald",
+      "pred": "Leaf Scald",
+      "confidence": 0.7939388751983643,
+      "top3": [
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.7939388751983643
+        },
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.03492073714733124
+        },
+        {
+          "label": "Bacterial Streak",
+          "confidence": 0.02169547788798809
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Scald/03218.jpg",
+      "truth": "Leaf Scald",
+      "pred": "Leaf Scald",
+      "confidence": 0.9530103802680969,
+      "top3": [
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.9530103802680969
+        },
+        {
+          "label": "Brown Spot",
+          "confidence": 0.011080381460487843
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.0064484430477023125
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Scald/03219.jpg",
+      "truth": "Leaf Scald",
+      "pred": "Leaf Scald",
+      "confidence": 0.9695716500282288,
+      "top3": [
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.9695716500282288
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.007385557517409325
+        },
+        {
+          "label": "Ragged Stunt Virus",
+          "confidence": 0.00516042485833168
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Scald/03220.jpg",
+      "truth": "Leaf Scald",
+      "pred": "Leaf Scald",
+      "confidence": 0.8325608968734741,
+      "top3": [
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.8325608968734741
+        },
+        {
+          "label": "Hispa",
+          "confidence": 0.05241452157497406
+        },
+        {
+          "label": "Healthy",
+          "confidence": 0.013370406813919544
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Scald/03221.jpg",
+      "truth": "Leaf Scald",
+      "pred": "Leaf Scald",
+      "confidence": 0.9270712733268738,
+      "top3": [
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.9270712733268738
+        },
+        {
+          "label": "Healthy",
+          "confidence": 0.008076286874711514
+        },
+        {
+          "label": "Grassy Stunt Virus",
+          "confidence": 0.0068305479362607
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Scald/03222.jpg",
+      "truth": "Leaf Scald",
+      "pred": "Leaf Scald",
+      "confidence": 0.9191902279853821,
+      "top3": [
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.9191902279853821
+        },
+        {
+          "label": "Sheath Blight",
+          "confidence": 0.019350968301296234
+        },
+        {
+          "label": "Bacterial Streak",
+          "confidence": 0.008744814433157444
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Scald/03223.jpg",
+      "truth": "Leaf Scald",
+      "pred": "Leaf Scald",
+      "confidence": 0.8064735531806946,
+      "top3": [
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.8064735531806946
+        },
+        {
+          "label": "Leaf Blast",
+          "confidence": 0.09774988144636154
+        },
+        {
+          "label": "Bacterial Streak",
+          "confidence": 0.01404206920415163
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Scald/03224.jpg",
+      "truth": "Leaf Scald",
+      "pred": "Leaf Scald",
+      "confidence": 0.909908652305603,
+      "top3": [
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.909908652305603
+        },
+        {
+          "label": "Healthy",
+          "confidence": 0.010958335362374783
+        },
+        {
+          "label": "Bakanae",
+          "confidence": 0.00856101606041193
+        }
+      ]
+    },
+    {
+      "file": "Leaf_Scald/03225.jpg",
+      "truth": "Leaf Scald",
+      "pred": "Leaf Scald",
+      "confidence": 0.9682980179786682,
+      "top3": [
+        {
+          "label": "Leaf Scald",
+          "confidence": 0.9682980179786682
+        },
+        {
+          "label": "Ragged Stunt Virus",
+          "confidence": 0.0050304727628827095
+        },
+        {
+          "label": "Bacterial Blight",
+          "confidence": 0.0043068742379546165
+        }
+      ]
+    }
+  ]
+}

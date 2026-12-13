@@ -1,0 +1,45 @@
+{
+  "input": "/kaggle/input/datasets/alamshihab075/rice-leaf-disease-an-images-dataset/Rice Disease",
+  "decoded": 27860,
+  "decode_failures": 3,
+  "failure_samples": [
+    "small:/kaggle/input/datasets/alamshihab075/rice-leaf-disease-an-images-dataset/Rice Disease/Brown Spot/DSC_0115.jpg:286x92",
+    "small:/kaggle/input/datasets/alamshihab075/rice-leaf-disease-an-images-dataset/Rice Disease/Brown Spot/DSC_0114.jpg:296x88",
+    "small:/kaggle/input/datasets/alamshihab075/rice-leaf-disease-an-images-dataset/Rice Disease/Brown Spot/DSC_0116.jpg:340x94"
+  ],
+  "exact_duplicate_files_collapsed": 1294,
+  "sha_label_conflicts_dropped": 0,
+  "near_duplicate_groups": 15610,
+  "near_conflict_clusters": 221,
+  "near_conflict_images_dropped": 5154,
+  "candidate_comparisons": 20218025,
+  "usable_images": 21412,
+  "class_counts": {
+    "Bacterial Blight": 2833,
+    "Bacterial Streak": 99,
+    "Bakanae": 100,
+    "Brown Spot": 4107,
+    "False Smut": 99,
+    "Grassy Stunt Virus": 98,
+    "Healthy": 2566,
+    "Hispa": 1944,
+    "Leaf Blast": 2747,
+    "Leaf Scald": 1250,
+    "Narrow Brown Spot": 612,
+    "Neck Blast": 937,
+    "Ragged Stunt Virus": 100,
+    "Sheath Blight": 628,
+    "Sheath Rot": 45,
+    "Stem Rot": 99,
+    "Tungro": 3148
+  },
+  "split_counts": {
+    "train": 13106,
+    "test": 4925,
+    "val": 3381
+  },
+  "excluded_classes": [
+    "Leaf Smut"
+  ],
+  "cache_short_side": 256
+}

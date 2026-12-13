@@ -33,7 +33,7 @@ apply; check the current Render pricing page before heavy use.
 | Service type | Static Site |
 | Build command | `npm ci && npm run build` |
 | Publish directory | `dist` |
-| Node version | 22 (or ≥22.12) |
+| Node version | 24 (Capacitor CLI requires ≥24) |
 | Rewrite | `/*` → `/index.html` |
 
 Add the headers from `render.yaml` under **Settings → Headers** if you do not use the
@@ -73,7 +73,7 @@ uploaded to Google Play.
 
 ### Build locally
 
-Requirements: JDK 21, Android SDK (compile SDK 37), Node 22.
+Requirements: JDK 21, Android SDK (compile SDK 37), Node 24.
 
 ```bash
 npm ci
@@ -103,6 +103,23 @@ contain a release key or pretend that a debug APK is Play-ready.
 Play Console also requires a privacy policy URL, data-safety declaration, content rating and
 screenshots. LeafOpen stores photos locally and does not transmit them, so the data-safety form
 is simple, but it must still be completed by the publisher.
+
+The policy is served with the app at `/privacy.html`. After deploying, submit the absolute URL:
+
+```text
+https://<your-site>/privacy.html
+```
+
+For the Play Console **Data safety** form, the honest answers for this build are:
+
+- No data collected or shared by the developer.
+- Photos are processed on the device and are not uploaded.
+- No analytics, advertising or crash-reporting SDK.
+- Camera permission is used only for field capture.
+- Users can delete all app data from Settings or by uninstalling.
+
+Screenshots and a 512 × 512 icon are in `docs/screenshots/` and `public/icons/`. Google Play also
+requires an App Bundle (`.aab`), not the debug APK.
 
 ## 3. Install as a PWA (no APK)
 

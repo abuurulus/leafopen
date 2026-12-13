@@ -42,9 +42,14 @@ manually labelable and exportable until a validated model exists.
 | --- | --- |
 | Upstream held-out test (grouped by leaf, n = 3,984) | **97.09% accuracy**, **94.73% macro-F1** |
 | LeafOpen independent 6-class set (n = 150) | **98.0%** (147/150), 3 adjacent-class errors |
+| LeafOpen retrain, same 150-image set | 97.3% (146/150) — **failed promotion**, not shipped |
 | Live field photos (user's Pixel 7 Pro) | **Pending** — the three Drive folders still need to be supplied |
 
-The 98% is not field accuracy. It is a small external sanity check with 25 images per class. The
+The 98% is not field accuracy. It is a small external sanity check with 25 images per class. A
+full retraining attempt on the noisier 18-class public set scored 79.1% on its own stricter
+group-aware held-out split (76.3% macro-F1) and failed the promotion gate, so the bootstrap
+checkpoint remains live. Negative results are documented, not hidden: see
+[`training/experiments/rice-v2/`](training/experiments/rice-v2/README.md). The
 model card, per-class table and failure cases are in [`docs/MODEL_CARD.md`](docs/MODEL_CARD.md)
 and [`docs/BENCHMARK.md`](docs/BENCHMARK.md). The review gate exists because real fields are
 harder than any benchmark.
@@ -93,7 +98,7 @@ npm run build
 npm run preview -- --port 4173 --strictPort
 ```
 
-Requirements: Node ≥ 22.12, npm. The 16.6 MB model and 15 MB ORT WASM runtime live in
+Requirements: Node ≥ 24 (Capacitor CLI requirement), npm. The 16.6 MB model and 15 MB ORT WASM runtime live in
 `public/`; `scripts/sync-ort.mjs` copies the runtime before dev/build.
 
 ## Tests
@@ -171,6 +176,12 @@ notes are in [`docs/DEPLOY.md`](docs/DEPLOY.md).
 
 Non-rice crops stay **manual/unlabeled** until step 3 passes its own external benchmark. The app
 does not ship a fake class list to look complete.
+
+## Privacy
+
+No account, no analytics, no advertising and no image upload. Photos, labels and sessions stay in
+IndexedDB/OPFS on the device. The full policy served with the app is
+[`public/privacy.html`](public/privacy.html); it is also linked from Settings → About.
 
 ## Licence
 

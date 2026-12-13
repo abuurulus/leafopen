@@ -35,6 +35,9 @@ training/runs/
 training/data/
 training/checkpoints/
 training/kaggle/output/
+training/kaggle/fetch/
+training/kaggle/rice-v2/
+training/kaggle/output-index.json
 
 # Android build output
 android/.gradle/

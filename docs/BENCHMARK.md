@@ -92,3 +92,18 @@ python training/evaluate_onnx_benchmark.py
 `training/evaluate_onnx_benchmark.py` prints the metrics and rewrites
 `training/external_benchmark.json`. The JSON in this repository is the canonical run used by the
 app's model card.
+
+## Retraining comparison — rice-v2 (2026-12-13)
+
+A LeafOpen-trained EfficientNet-B0 was produced from the public 18-folder rice dataset and scored
+on the **same** 150 images:
+
+| Model | External 150 | Its own held-out split |
+| --- | ---: | --- |
+| `rice-v1` bootstrap (live) | **147/150 = 98.0%** | 97.09% accuracy / 94.73% macro-F1 (upstream, n = 3,984) |
+| `rice-v2` retrain (not shipped) | 146/150 = 97.3% | 79.07% accuracy / 76.31% macro-F1 (LeafOpen, n = 4,925) |
+
+The held-out rows are not directly comparable: they use different splits and cleaning rules. The
+retrain failed the promotion gate (macro-F1 < 0.9473, five verified classes below 0.85 F1) and
+was not shipped. Its external score being one image lower than v1 reinforces the decision. Full
+report: [`training/experiments/rice-v2/`](../training/experiments/rice-v2/README.md).

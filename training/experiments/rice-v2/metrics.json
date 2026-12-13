@@ -1,0 +1,815 @@
+{
+  "id": "rice-v2",
+  "name": "LeafOpen Rice v2",
+  "version": "2.0.0",
+  "architecture": "efficientnet_b0",
+  "parametersM": 4.029,
+  "input": {
+    "shape": [
+      1,
+      3,
+      224,
+      224
+    ],
+    "layout": "NCHW",
+    "resizeShortSide": 256,
+    "centerCrop": 224,
+    "interpolation": "bicubic",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "labels": [
+    "Bacterial Blight",
+    "Bacterial Streak",
+    "Bakanae",
+    "Brown Spot",
+    "False Smut",
+    "Grassy Stunt Virus",
+    "Healthy",
+    "Hispa",
+    "Leaf Blast",
+    "Leaf Scald",
+    "Narrow Brown Spot",
+    "Neck Blast",
+    "Ragged Stunt Virus",
+    "Sheath Blight",
+    "Sheath Rot",
+    "Stem Rot",
+    "Tungro"
+  ],
+  "source": {
+    "model": "Kaggle: alamshihab075/rice-leaf-disease-an-images-dataset",
+    "role": "LeafOpen-trained checkpoint",
+    "exported": "2026-12-12"
+  },
+  "metrics": {
+    "accuracy": 0.7906598984771573,
+    "macroF1": 0.7630667800736132,
+    "testImages": 4925,
+    "bestValMacroF1": 0.8012773100223329,
+    "bestEpoch": 8,
+    "epochs": 11,
+    "perClass": {
+      "Bacterial Blight": {
+        "precision": 0.9298642533936652,
+        "recall": 0.5913669064748202,
+        "f1": 0.7229551451187335,
+        "support": 695,
+        "true_index": 0
+      },
+      "Bacterial Streak": {
+        "precision": 0.6363636363636364,
+        "recall": 1.0,
+        "f1": 0.7777777777777778,
+        "support": 14,
+        "true_index": 1
+      },
+      "Bakanae": {
+        "precision": 0.9375,
+        "recall": 1.0,
+        "f1": 0.967741935483871,
+        "support": 15,
+        "true_index": 2
+      },
+      "Brown Spot": {
+        "precision": 0.990613266583229,
+        "recall": 0.6979717813051146,
+        "f1": 0.8189342990170719,
+        "support": 2268,
+        "true_index": 3
+      },
+      "False Smut": {
+        "precision": 0.5769230769230769,
+        "recall": 1.0,
+        "f1": 0.7317073170731707,
+        "support": 15,
+        "true_index": 4
+      },
+      "Grassy Stunt Virus": {
+        "precision": 0.6086956521739131,
+        "recall": 0.9333333333333333,
+        "f1": 0.7368421052631579,
+        "support": 15,
+        "true_index": 5
+      },
+      "Healthy": {
+        "precision": 0.8020833333333334,
+        "recall": 0.9846547314578005,
+        "f1": 0.8840413318025259,
+        "support": 391,
+        "true_index": 6
+      },
+      "Hispa": {
+        "precision": 0.9362416107382551,
+        "recall": 0.9362416107382551,
+        "f1": 0.9362416107382551,
+        "support": 298,
+        "true_index": 7
+      },
+      "Leaf Blast": {
+        "precision": 0.44046242774566474,
+        "recall": 0.943069306930693,
+        "f1": 0.6004728132387707,
+        "support": 404,
+        "true_index": 8
+      },
+      "Leaf Scald": {
+        "precision": 0.9187817258883249,
+        "recall": 0.9836956521739131,
+        "f1": 0.9501312335958005,
+        "support": 184,
+        "true_index": 9
+      },
+      "Narrow Brown Spot": {
+        "precision": 0.3148148148148148,
+        "recall": 0.9444444444444444,
+        "f1": 0.4722222222222222,
+        "support": 90,
+        "true_index": 10
+      },
+      "Neck Blast": {
+        "precision": 0.9927007299270073,
+        "recall": 1.0,
+        "f1": 0.9963369963369964,
+        "support": 136,
+        "true_index": 11
+      },
+      "Ragged Stunt Virus": {
+        "precision": 0.1780821917808219,
+        "recall": 0.8666666666666667,
+        "f1": 0.29545454545454547,
+        "support": 15,
+        "true_index": 12
+      },
+      "Sheath Blight": {
+        "precision": 0.5816993464052288,
+        "recall": 0.967391304347826,
+        "f1": 0.726530612244898,
+        "support": 92,
+        "true_index": 13
+      },
+      "Sheath Rot": {
+        "precision": 0.46153846153846156,
+        "recall": 1.0,
+        "f1": 0.631578947368421,
+        "support": 6,
+        "true_index": 14
+      },
+      "Stem Rot": {
+        "precision": 0.6,
+        "recall": 1.0,
+        "f1": 0.75,
+        "support": 15,
+        "true_index": 15
+      },
+      "Tungro": {
+        "precision": 0.9477351916376306,
+        "recall": 1.0,
+        "f1": 0.9731663685152058,
+        "support": 272,
+        "true_index": 16
+      }
+    },
+    "confusions": [
+      {
+        "truth": "Brown Spot",
+        "pred": "Leaf Blast",
+        "count": 394
+      },
+      {
+        "truth": "Brown Spot",
+        "pred": "Narrow Brown Spot",
+        "count": 173
+      },
+      {
+        "truth": "Bacterial Blight",
+        "pred": "Leaf Blast",
+        "count": 82
+      },
+      {
+        "truth": "Brown Spot",
+        "pred": "Healthy",
+        "count": 70
+      },
+      {
+        "truth": "Bacterial Blight",
+        "pred": "Sheath Blight",
+        "count": 63
+      },
+      {
+        "truth": "Bacterial Blight",
+        "pred": "Ragged Stunt Virus",
+        "count": 58
+      },
+      {
+        "truth": "Brown Spot",
+        "pred": "Bacterial Blight",
+        "count": 27
+      },
+      {
+        "truth": "Hispa",
+        "pred": "Healthy",
+        "count": 17
+      },
+      {
+        "truth": "Bacterial Blight",
+        "pred": "Tungro",
+        "count": 15
+      },
+      {
+        "truth": "Bacterial Blight",
+        "pred": "Hispa",
+        "count": 11
+      },
+      {
+        "truth": "Bacterial Blight",
+        "pred": "Leaf Scald",
+        "count": 11
+      },
+      {
+        "truth": "Bacterial Blight",
+        "pred": "Stem Rot",
+        "count": 9
+      },
+      {
+        "truth": "Brown Spot",
+        "pred": "Grassy Stunt Virus",
+        "count": 9
+      },
+      {
+        "truth": "Bacterial Blight",
+        "pred": "False Smut",
+        "count": 8
+      },
+      {
+        "truth": "Bacterial Blight",
+        "pred": "Brown Spot",
+        "count": 7
+      },
+      {
+        "truth": "Bacterial Blight",
+        "pred": "Narrow Brown Spot",
+        "count": 6
+      },
+      {
+        "truth": "Bacterial Blight",
+        "pred": "Sheath Rot",
+        "count": 6
+      },
+      {
+        "truth": "Leaf Blast",
+        "pred": "Narrow Brown Spot",
+        "count": 6
+      },
+      {
+        "truth": "Leaf Blast",
+        "pred": "Brown Spot",
+        "count": 5
+      },
+      {
+        "truth": "Bacterial Blight",
+        "pred": "Healthy",
+        "count": 4
+      },
+      {
+        "truth": "Brown Spot",
+        "pred": "Bacterial Streak",
+        "count": 4
+      },
+      {
+        "truth": "Leaf Blast",
+        "pred": "Healthy",
+        "count": 4
+      },
+      {
+        "truth": "Bacterial Blight",
+        "pred": "Bacterial Streak",
+        "count": 3
+      },
+      {
+        "truth": "Brown Spot",
+        "pred": "Hispa",
+        "count": 3
+      },
+      {
+        "truth": "Healthy",
+        "pred": "Leaf Blast",
+        "count": 3
+      },
+      {
+        "truth": "Leaf Blast",
+        "pred": "Hispa",
+        "count": 3
+      },
+      {
+        "truth": "Leaf Scald",
+        "pred": "Leaf Blast",
+        "count": 3
+      },
+      {
+        "truth": "Brown Spot",
+        "pred": "False Smut",
+        "count": 2
+      },
+      {
+        "truth": "Brown Spot",
+        "pred": "Ragged Stunt Virus",
+        "count": 2
+      },
+      {
+        "truth": "Healthy",
+        "pred": "Hispa",
+        "count": 2
+      }
+    ],
+    "confusionMatrix": [
+      [
+        411,
+        3,
+        0,
+        7,
+        8,
+        0,
+        4,
+        11,
+        82,
+        11,
+        6,
+        1,
+        58,
+        63,
+        6,
+        9,
+        15
+      ],
+      [
+        0,
+        14,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        27,
+        4,
+        0,
+        1583,
+        2,
+        9,
+        70,
+        3,
+        394,
+        0,
+        173,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        14,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        385,
+        2,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        17,
+        279,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        5,
+        0,
+        0,
+        4,
+        3,
+        381,
+        2,
+        6,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        181,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        85,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        136,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        13,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        89,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        15,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        272
+      ]
+    ],
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 2.7031716541827007,
+        "val_loss": 1.5109435844856831,
+        "val_accuracy": 0.538893818396924,
+        "val_macro_f1": 0.41985889891070227,
+        "seconds": 92.6,
+        "lr": 8.42127977003154e-05
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.137414025911098,
+        "val_loss": 0.9619621599753627,
+        "val_accuracy": 0.7074829931972789,
+        "val_macro_f1": 0.7008216837047588,
+        "seconds": 52.4,
+        "lr": 0.0002284249664720021
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.8870277645459489,
+        "val_loss": 0.7646032966843056,
+        "val_accuracy": 0.792664892043774,
+        "val_macro_f1": 0.7514011118693936,
+        "seconds": 53.7,
+        "lr": 0.00029999978254648823
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.7927992843624728,
+        "val_loss": 0.7855323009265665,
+        "val_accuracy": 0.7908902691511387,
+        "val_macro_f1": 0.7525501366896264,
+        "seconds": 52.0,
+        "lr": 0.0002908663686089936
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.7381514610724651,
+        "val_loss": 0.6634160939012361,
+        "val_accuracy": 0.831706595681751,
+        "val_macro_f1": 0.7847357981144539,
+        "seconds": 51.7,
+        "lr": 0.00026474246401992496
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.707924482896276,
+        "val_loss": 0.6471667499566565,
+        "val_accuracy": 0.8361431529133393,
+        "val_macro_f1": 0.7976321978021221,
+        "seconds": 51.1,
+        "lr": 0.00022477899722049362
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.6842789080112777,
+        "val_loss": 0.6469588395879136,
+        "val_accuracy": 0.839396628216504,
+        "val_macro_f1": 0.7966840306676839,
+        "seconds": 51.2,
+        "lr": 0.00017579615210466565
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.6653106680230004,
+        "val_loss": 0.602834918010397,
+        "val_accuracy": 0.8450162673765158,
+        "val_macro_f1": 0.8012773100223329,
+        "seconds": 51.7,
+        "lr": 0.0001237019827032118
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.656701368174443,
+        "val_loss": 0.653022095655785,
+        "val_accuracy": 0.8352558414670216,
+        "val_macro_f1": 0.7983206940152766,
+        "seconds": 51.8,
+        "lr": 7.477981467400535e-05
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.6468492996669009,
+        "val_loss": 0.6508152108794837,
+        "val_accuracy": 0.8432416444838805,
+        "val_macro_f1": 0.793449800394753,
+        "seconds": 51.7,
+        "lr": 3.493038349567195e-05
+      },
+      {
+        "epoch": 11,
+        "train_loss": 0.6423829121479055,
+        "val_loss": 0.6363224757912948,
+        "val_accuracy": 0.8461993493049393,
+        "val_macro_f1": 0.7875748429531949,
+        "seconds": 51.7,
+        "lr": 8.960118683286845e-06
+      }
+    ],
+    "split": {
+      "train": 13106,
+      "val": 3381,
+      "test": 4925
+    },
+    "classCounts": {
+      "Bacterial Blight": 2833,
+      "Bacterial Streak": 99,
+      "Bakanae": 100,
+      "Brown Spot": 4107,
+      "False Smut": 99,
+      "Grassy Stunt Virus": 98,
+      "Healthy": 2566,
+      "Hispa": 1944,
+      "Leaf Blast": 2747,
+      "Leaf Scald": 1250,
+      "Narrow Brown Spot": 612,
+      "Neck Blast": 937,
+      "Ragged Stunt Virus": 100,
+      "Sheath Blight": 628,
+      "Sheath Rot": 45,
+      "Stem Rot": 99,
+      "Tungro": 3148
+    },
+    "seed": 42,
+    "device": "cuda"
+  },
+  "parity": {
+    "maxAbsDiff": 1.6689300537109375e-06,
+    "sizeBytes": 16091979,
+    "sessionInputs": [
+      "images"
+    ],
+    "sessionOutputs": [
+      "logits"
+    ],
+    "labels": [
+      "Bacterial Blight",
+      "Bacterial Streak",
+      "Bakanae",
+      "Brown Spot",
+      "False Smut",
+      "Grassy Stunt Virus",
+      "Healthy",
+      "Hispa",
+      "Leaf Blast",
+      "Leaf Scald",
+      "Narrow Brown Spot",
+      "Neck Blast",
+      "Ragged Stunt Virus",
+      "Sheath Blight",
+      "Sheath Rot",
+      "Stem Rot",
+      "Tungro"
+    ]
+  }
+}
