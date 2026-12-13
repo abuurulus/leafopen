@@ -118,8 +118,10 @@ For the Play Console **Data safety** form, the honest answers for this build are
 - Camera permission is used only for field capture.
 - Users can delete all app data from Settings or by uninstalling.
 
-Screenshots and a 512 × 512 icon are in `docs/screenshots/` and `public/icons/`. Google Play also
-requires an App Bundle (`.aab`), not the debug APK.
+Screenshots and a 512 × 512 icon are in `docs/screenshots/` and `public/icons/`. The ready-made
+feature graphic, listing copy and data-safety answers are in
+[`docs/play-store/`](play-store/README.md). Google Play also requires an App Bundle (`.aab`), not
+the debug APK.
 
 ## 3. Install as a PWA (no APK)
 
