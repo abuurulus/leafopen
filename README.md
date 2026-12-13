@@ -76,7 +76,7 @@ files and are not treated as duplicates.
 ## Quick start
 
 ```bash
-git clone https://github.com/iparthanth/leafopen.git
+git clone https://github.com/abuurulus/leafopen.git
 cd leafopen
 npm ci
 npm run dev          # http://localhost:5173
@@ -108,7 +108,7 @@ See [`docs/TESTING.md`](docs/TESTING.md) for every check and the camera proof.
 
 - **PWA:** Render static blueprint in [`render.yaml`](render.yaml); free, static, never sleeps.
 - **APK:** GitHub Actions builds a debug APK and publishes the rolling
-  [`android-latest`](https://github.com/iparthanth/leafopen/releases/tag/android-latest) release.
+  [`android-latest`](https://github.com/abuurulus/leafopen/releases/tag/android-latest) release.
 - **Play Store:** requires a publisher-owned release keystore and AAB; the exact path is in
   [`docs/DEPLOY.md`](docs/DEPLOY.md).
 
@@ -151,7 +151,7 @@ works offline after install. Camera access is declared in `AndroidManifest.xml` 
 Capacitor's permission bridge.
 
 ```text
-https://github.com/iparthanth/leafopen/releases/download/android-latest/leafopen-debug.apk
+https://github.com/abuurulus/leafopen/releases/download/android-latest/leafopen-debug.apk
 ```
 
 The debug APK is for field testing, not a Play Store upload. Build instructions and signing

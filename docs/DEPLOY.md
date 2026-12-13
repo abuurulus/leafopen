@@ -8,7 +8,7 @@ key, no inference cost and no sleeping server.
 The repository contains [`render.yaml`](../render.yaml) and the equivalent
 [`public/_headers`](../public/_headers) / [`public/_redirects`](../public/_redirects).
 
-1. Push the repository to `https://github.com/iparthanth/leafopen`.
+1. Push the repository to `https://github.com/abuurulus/leafopen`.
 2. Open [Render Dashboard](https://dashboard.render.com/) → **New** → **Blueprint**.
 3. Connect the GitHub repository and select the `main` branch.
 4. Render reads `render.yaml`, runs `npm ci && npm run build`, and publishes `dist/`.
@@ -58,7 +58,7 @@ Every push to `main` runs [`.github/workflows/android.yml`](../.github/workflows
 Download:
 
 ```
-https://github.com/iparthanth/leafopen/releases/download/android-latest/leafopen-debug.apk
+https://github.com/abuurulus/leafopen/releases/download/android-latest/leafopen-debug.apk
 ```
 
 On a Pixel 7 Pro:
